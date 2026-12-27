@@ -1,155 +1,251 @@
 # Painel de Itens para Remnant 2
 
-Painel para Windows que dropa itens no **Remnant 2** com um clique, sem abrir o console e sem sair do jogo. Também traz as listas de comandos prontas para copiar, em TXT e PDF.
+Um painel que faz cair qualquer item no **Remnant 2**. Você clica em **Dropar** e o item aparece no chão, do lado do seu personagem.
 
-![Painel com as abas de armas](imagens/painel.png)
+Funciona só no **PC**, com o jogo comprado na **Steam**.
 
-> **Só para PC (Steam).** Use por sua conta e risco: faça uma cópia do save antes, prefira jogar solo e evite os itens da aba **Missão**, que podem bagunçar o progresso. Projeto de fã, sem ligação com os criadores do jogo.
+## ⬇️ Baixe estes 2 arquivos
 
-## O que tem aqui
+Você precisa dos **dois**. Clique em cada um para baixar:
 
-| Pasta | Conteúdo |
-|---|---|
-| `Painel Remnant 2` | O painel e o mod `PainelDrop`, que liga o painel ao jogo |
-| `Mod do console` | O arquivo `Mod do console.zip`, com tudo o que vai na pasta do jogo |
-| `Listas` | Comandos prontos para colar no console, em TXT e PDF |
+| | Arquivo | Para que serve | Onde vai |
+|---|---|---|---|
+| **1** | **[⬇️ remnant.zip](https://github.com/habinet0308/remnant2-painel-itens/raw/main/remnant.zip)** | É o mod. Sem ele nada funciona. | Na **pasta do jogo** |
+| **2** | **[⬇️ Lista de itens mod Remnant.zip](https://github.com/habinet0308/remnant2-painel-itens/raw/main/Lista%20de%20itens%20mod%20Remnant.zip)** | É o painel com os botões e as listas de itens. | Em **Documentos** |
 
-O painel tem 944 itens separados em abas: armas curtas, longas e corpo a corpo, armaduras, arquétipos, anéis, amuletos, relíquias, fragmentos, mutadores, características, materiais, consumíveis, munição e missão.
+Eles vão para a sua pasta **Downloads**. Não precisa baixar mais nada desta página.
 
-## O que você precisa
+---
 
-- Windows 10 ou 11
-- Remnant 2 da Steam
+# Passo a passo
 
-Todos os arquivos necessários estão aqui no repositório.
+Faça na ordem, sem pular nenhum. Leva uns 10 minutos, e a instalação é **uma vez só**.
 
-## Tutorial
+## Passo 1: guarde uma cópia do seu save
 
-### 1. Baixar tudo
+Assim, se algo der errado, você não perde seu personagem.
 
-1. Nesta página, clique em **Code > Download ZIP**.
-2. Antes de extrair, clique com o botão direito no ZIP, abra **Propriedades**, marque **Desbloquear** (se aparecer) e confirme.
-3. Extraia em uma pasta sua, como Documentos. **Não** extraia dentro da pasta do jogo.
-
-### 2. Colocar o mod na pasta do jogo
-
-1. Feche o jogo.
-2. Abra a pasta do jogo. Na Steam: botão direito em **Remnant 2 > Gerenciar > Ver arquivos locais**.
-3. Entre em `Remnant2`, depois em `Binaries`, depois em `Win64`. O caminho costuma ser:
+1. **Feche o Remnant 2.**
+2. No teclado, aperte a tecla **Windows** e a letra **R** ao mesmo tempo. Abre uma janelinha.
+3. Copie o texto abaixo, cole na janelinha e aperte **Enter**:
 
    ```text
-   C:\Program Files (x86)\Steam\steamapps\common\Remnant2\Remnant2\Binaries\Win64
+   %USERPROFILE%\Saved Games
    ```
 
-4. Na pasta que você baixou, abra `Mod do console` e depois `Mod do console.zip`.
-5. Selecione **tudo o que está dentro do zip** e copie para a pasta `Win64`. Se já tiver outros mods em UE4SS, guarde uma cópia da pasta `Mods` antes de substituir.
+4. Clique com o botão direito na pasta **Remnant2** e escolha **Copiar**.
+5. Vá para a Área de Trabalho, clique com o botão direito em um lugar vazio e escolha **Colar**.
 
-No final, deve ficar assim:
+✅ **Deu certo se:** apareceu uma pasta `Remnant2` na sua Área de Trabalho. Deixe ela guardada.
 
-```text
-Win64
-├── Remnant2-Win64-Shipping.exe   (já existia)
-├── dwmapi.dll
-├── UE4SS.dll
-├── UE4SS-settings.ini
-└── Mods
-    ├── ConsoleCommandsMod
-    ├── ConsoleEnablerMod
-    ├── PainelDrop
-    ├── SummonableTraits
-    └── ...
-```
+## Passo 2: desbloqueie e extraia os 2 arquivos
 
-6. Abra o jogo, entre no mundo e aperte **F10**. Se o console abrir, deu certo. Aperte F10 de novo até ele fechar.
+O Windows às vezes bloqueia arquivos baixados da internet. Faça isto com **cada um dos dois** arquivos:
 
-### 3. Abrir o painel
+1. Abra a pasta **Downloads**.
+2. Clique com o botão **direito** no arquivo e escolha **Propriedades**.
+3. Olhe na parte de baixo da janela. Se tiver uma caixinha **Desbloquear**, marque. Se não tiver, tudo bem, siga em frente.
+4. Clique em **OK**.
+5. Clique com o botão direito no arquivo de novo, escolha **Extrair Tudo...** e clique em **Extrair**.
 
-1. Com o jogo aberto e o personagem no mundo, abra a pasta `Painel Remnant 2` e dê dois cliques em `Abrir Painel.cmd`.
-2. Quando a luz ficar **verde** e aparecer **Pronto para dropar**, clique em **Dropar**.
+✅ **Deu certo se:** agora existem duas **pastas** em Downloads, uma chamada `remnant` e outra chamada `Lista de itens mod Remnant`.
 
-A ligação entre o painel e o jogo (`PainelDrop`) já vem dentro do zip. Se o botão **Instalar no jogo** aparecer no painel, feche o jogo, clique nele e abra o jogo de novo.
+## Passo 3: abra a pasta do jogo
+
+1. Confira se o jogo está **fechado**.
+2. Abra a **Steam** e clique em **Biblioteca**.
+3. Na lista da esquerda, clique com o botão **direito** em **Remnant II**.
+4. Escolha **Gerenciar** e depois **Ver arquivos locais**. Abre uma pasta.
+5. Dentro dela, abra estas pastas, uma depois da outra:
+
+   **`Remnant2`** ➜ **`Binaries`** ➜ **`Win64`**
+
+✅ **Deu certo se:** você está vendo um arquivo chamado `Remnant2-Win64-Shipping`. **Deixe essa janela aberta.**
+
+❌ **Não está vendo?** Você está na pasta errada. Feche e comece o passo 3 de novo.
+
+## Passo 4: copie o mod para a pasta do jogo
+
+1. Abra **outra** janela e vá em **Downloads**.
+2. Abra a pasta `remnant` (se aparecer outra `remnant` dentro, abra também).
+3. Abra a pasta **`COPIE O QUE ESTA AQUI DENTRO PARA Win64`**.
+4. Você vai ver 4 coisas: `Mods`, `dwmapi`, `UE4SS` e `UE4SS-settings`.
+5. Aperte **Ctrl + A** para selecionar tudo.
+6. Aperte **Ctrl + C** para copiar.
+7. Volte para a janela **`Win64`** que você deixou aberta no passo 3.
+8. Clique em um lugar vazio dela e aperte **Ctrl + V** para colar.
+9. Se o Windows perguntar, escolha **Substituir os arquivos no destino**.
+
+![O que copiar e onde colar](imagens/copiar-arquivos.png)
+
+✅ **Deu certo se:** dentro de `Win64` agora existem a pasta `Mods` e o arquivo `UE4SS`, junto com o `Remnant2-Win64-Shipping`.
+
+❌ **Erro mais comum:** copiar a pasta `COPIE O QUE ESTA AQUI DENTRO...` inteira. É para copiar **o que está dentro dela**.
+
+> Já usa outros mods com UE4SS? Guarde uma cópia da sua pasta `Mods` antes de substituir.
+
+## Passo 5: veja se o mod funcionou
+
+1. Abra o Remnant 2 pela Steam, como sempre.
+2. Entre no jogo com o seu personagem, até conseguir andar.
+3. Aperte **F10**. Em alguns notebooks é **Fn + F10**.
+
+✅ **Deu certo se:** apareceu uma barrinha preta para digitar na parte de baixo da tela. Aperte **F10** de novo até ela sumir.
+
+❌ **Não apareceu nada?** Os arquivos foram para o lugar errado. Feche o jogo e refaça os passos 3 e 4.
+
+## Passo 6: guarde o painel em um lugar seu
+
+1. Abra **Downloads** e depois a pasta `Lista de itens mod Remnant`.
+2. Copie a pasta **`Painel Remnant 2`** para **Documentos**.
+
+⚠️ **Não** coloque o painel dentro da pasta do jogo.
+
+## Passo 7: abra o painel
+
+1. **Deixe o jogo aberto**, com o personagem andando no mundo.
+2. Aperte **Alt + Tab** para sair do jogo sem fechar.
+3. Vá em **Documentos** e abra a pasta `Painel Remnant 2`.
+4. Dê dois cliques em **`Abrir Painel`** (o arquivo `.cmd`).
+5. Se aparecer uma tela azul **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**. Ela aparece porque o painel não é de uma empresa conhecida.
+6. Espere uns segundos até o painel abrir.
+
+✅ **Deu certo se:** a bolinha no canto de cima está **verde** e está escrito **Conectado**.
+
+❌ **Apareceu o botão "Instalar no jogo"?** Feche o jogo, clique nele e abra o jogo de novo.
+
+## Passo 8: drope seu primeiro item 🎉
+
+![Painel com números](imagens/painel-numerado.png)
+
+1. **(1)** Confira se a bolinha está **verde**.
+2. **(3)** Clique em uma aba da esquerda, como **Anéis**.
+3. **(4)** Clique em **Dropar** em **um** item.
+4. Volte para o jogo com **Alt + Tab**. O item está no chão, perto do personagem. É só pegar.
+
+Se quiser achar um item pelo nome, digite no campo **Buscar (2)**. Os nomes são em **inglês**: digite `ring`, `heart` ou `shotgun`, por exemplo.
+
+**Pronto, está instalado!** 
+
+---
+
+# Nas próximas vezes
+
+Não precisa instalar de novo. É só:
+
+1. Abrir o jogo e entrar com o personagem.
+2. Abrir o `Abrir Painel`.
+3. Esperar a bolinha verde e clicar em **Dropar**.
+
+💡 Quer o painel por cima do jogo? Nas opções de vídeo do jogo, escolha **janela sem bordas** e marque **Sempre no topo** no painel.
+
+# O que é cada coisa no painel
+
+| No painel | O que faz |
+|---|---|
+| **Dropar** | Faz o item cair |
+| **Buscar** | Procura pelo nome em inglês |
+| ⭐ **Estrela** | Guarda o item na aba Favoritos |
+| **Nível das armas** | O nível em que a arma cai. O máximo é 255. |
+| **Nível das armaduras** | O nível em que a armadura cai. O máximo é 255. |
+| **Cópias** | Quantas vezes o item cai |
+| **Quantidade** | Para materiais, consumíveis e munição. Exemplo: 1000 de sucata (`Scraps`). |
+| **Dropar todos da lista** | Dropa **tudo** que está aparecendo. Cuidado! |
+| **Parar fila** | Cancela o que ainda não caiu |
+
+| Bolinha | O que significa | O que fazer |
+|---|---|---|
+| 🟢 Verde | Tudo certo | Pode dropar |
+| 🟡 Amarela | O jogo está abrindo ou não respondeu | Espere um pouco. Se continuar, feche e abra o jogo. |
+| 🔴 Vermelha | O jogo está fechado ou falta instalar | Leia o que está escrito do lado da bolinha |
+
+# ⚠️ Cuidados
+
+- **Comece dropando um item por vez**, em um lugar seguro como o Distrito 13.
+- **Não drope itens da aba Missão**, a não ser que saiba o que está fazendo. Eles podem bagunçar a história do seu save.
+- **Prefira jogar sozinho** quando for dropar.
+- Use por sua conta e risco. É um projeto de fã, sem ligação com os criadores do jogo.
+
+# Deu problema?
 
 <details>
-<summary>Instalar só a ligação do painel, à mão</summary>
+<summary><b>Apertei F10 e não abriu nada</b></summary>
 
-Para quem já tem o mod do console funcionando:
-
-1. Copie a pasta `Painel Remnant 2\mod\PainelDrop` para dentro de `Win64\Mods`.
-2. Dentro dela, crie um arquivo vazio chamado `enabled.txt`. Confira se não ficou `enabled.txt.txt`.
-
-```text
-Win64\Mods\PainelDrop
-├── enabled.txt
-└── Scripts
-    └── main.lua
-```
-
+Os arquivos estão na pasta errada. Refaça os passos 3 e 4. O arquivo `UE4SS` tem que ficar **na mesma pasta** que o `Remnant2-Win64-Shipping`.
 </details>
 
-### 4. Usar no dia a dia
+<details>
+<summary><b>O painel não abre</b></summary>
 
-1. Abra o jogo e entre no mundo.
-2. Abra o `Abrir Painel.cmd`.
-3. Espere a luz verde e clique em **Dropar**.
+Confira se você **extraiu** o arquivo (passo 2). Se abrir o painel direto de dentro do zip, ele não funciona. Confira também se a pasta tem `Abrir Painel`, `Painel.ps1` e `itens.csv` juntos.
+</details>
 
-| Campo | O que faz |
-|---|---|
-| Nível das armas | Nível pedido para as armas (padrão 250, máximo 255) |
-| Nível das armaduras | Nível pedido para as armaduras (acima de 255, o mod usa 255) |
-| Cópias | Quantas vezes o item cai |
-| Quantidade | Quantidade por item; vale para materiais, consumíveis e munição |
+<details>
+<summary><b>"Não achei o Remnant 2 com o mod do console instalado"</b></summary>
 
-A busca usa o nome em inglês. A estrela guarda o item nos **Favoritos**, e **Parar fila** cancela o que ainda não caiu.
+Falta fazer o passo 4, ou o seu jogo não é o da Steam. O painel não funciona com Game Pass nem Epic.
+</details>
 
-## Usar só as listas, sem o painel
+<details>
+<summary><b>"Entre no mundo com o personagem primeiro"</b></summary>
 
-1. Abra um arquivo da pasta `Listas` e copie um comando, inclusive o `|` do final.
-2. No jogo, aperte **F10**, cole com **Ctrl+V** e aperte **Enter**.
+Você está no menu. Carregue o personagem, espere conseguir andar e tente de novo.
+</details>
 
-O formato é `summon <item> <cópias> <quantidade> <nível>|`. Exemplo:
+<details>
+<summary><b>Cliquei em Dropar e não caiu nada</b></summary>
+
+Olhe no chão em volta do personagem. Se não caiu, teste outro item. Estes cinco podem falhar: Light Extract, Numbing Agent, Mythril Alloy, Alien Alloy e Ancient Alloy.
+</details>
+
+<details>
+<summary><b>A arma veio com metade do nível</b></summary>
+
+É normal. O próprio jogo ajusta algumas armas especiais. Pedindo 250, elas podem vir com 125.
+</details>
+
+<details>
+<summary><b>Apareceu "Fatal Error!"</b></summary>
+
+Clique em **OK**, feche o jogo e abra de novo. Se acontecer sempre, uma atualização do jogo pode ter quebrado o mod.
+</details>
+
+<details>
+<summary><b>O antivírus reclamou</b></summary>
+
+Mods que mexem no jogo às vezes causam alerta. Se não se sentir seguro, não instale. O código do painel está aberto nesta página para quem quiser conferir.
+</details>
+
+# Como tirar tudo
+
+1. Feche o jogo e abra a pasta `Win64` (passo 3).
+2. Apague **só** estes 4: a pasta `Mods` e os arquivos `dwmapi`, `UE4SS` e `UE4SS-settings`.
+3. Apague a pasta `Painel Remnant 2` de Documentos.
+
+⚠️ Não apague mais nada da pasta do jogo. Se apagar algo sem querer, na Steam clique com o botão direito no jogo e vá em **Propriedades > Arquivos instalados > Verificar integridade**.
+
+# Extra: dropar sem o painel
+
+<details>
+<summary>Usar as listas de comandos no console</summary>
+
+1. Na pasta `Listas`, abra um arquivo `.txt`.
+2. Copie **uma linha inteira**, com o `|` do final.
+3. No jogo, aperte **F10**, depois **Ctrl + V** e **Enter**.
+
+Exemplo:
 
 ```text
 summon /Game/World_Base/Items/Weapons/HandGuns/Special/Enigma/Weapon_Enigma.Weapon_Enigma_C 1 1 250|
 ```
 
-| Lista | Conteúdo |
-|---|---|
-| Lista completa | 784 comandos: armas, armaduras, anéis, amuletos e mais |
-| Armas +250 | 112 armas |
-| Armaduras +500 | 120 peças |
-| Arquetipos | Material dos 14 arquétipos, para levar ao Wallace |
-| Arquetipos direto | Os 14 engramas já prontos |
+Os três números são: **cópias**, **quantidade** e **nível**. As listas em PDF têm os mesmos comandos.
+</details>
 
-Prefira o TXT para copiar muitos comandos: alguns leitores de PDF bagunçam as quebras de linha.
-
-## Problemas comuns
-
-**A luz está vermelha ou amarela.** Feche e abra o jogo de novo. O mod só carrega quando o jogo abre.
-
-**"Não achei o Remnant 2 com o mod do console instalado".** Falta o passo 2, ou o jogo não é o da Steam. O painel só procura a versão da Steam.
-
-**Aparece "Entre no mundo com o personagem primeiro".** O painel não dropa no menu.
-
-**A arma especial veio com metade do nível.** É ajuste do próprio jogo na hora de pegar a arma. Pedindo 250, algumas especiais ficam com 125.
-
-**A armadura não mudou com o nível.** Armadura não tem melhoria no Remnant 2, então o nível provavelmente não faz diferença.
-
-**Aparece "Fatal Error!" no jogo.** É o UE4SS avisando de uma falha. Feche e abra o jogo de novo. Se continuar, uma atualização do jogo pode ter quebrado o mod do console.
-
-**Um item não cai.** Alguns comandos vieram incompletos na lista original e podem falhar: Light Extract, Numbing Agent, Mythril Alloy, Alien Alloy e Ancient Alloy.
-
-## Desinstalar
-
-Feche o jogo e apague a pasta `Win64\Mods\PainelDrop`. O mod do console continua funcionando. Para tirar o mod inteiro, apague de `Win64` os itens que vieram do zip: `dwmapi.dll`, `UE4SS.dll`, `UE4SS-settings.ini` e a pasta `Mods`.
-
-## Como funciona
-
-O painel é uma janela em PowerShell (`Painel.ps1`). Ele escreve os pedidos em um arquivo de texto, e o `main.lua`, carregado pelo UE4SS, lê esse arquivo e cria o item dentro do jogo. Nada é enviado para a internet.
-
-## Créditos
+# Créditos
 
 - Listas de itens originais e pacote do console: Rubão Games
-- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), que permite rodar mods em Lua no jogo (licença MIT, incluída na pasta `Mod do console`)
+- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), que permite rodar mods em Lua no jogo (licença MIT, incluída no `remnant.zip`)
 - Separação das armas por tipo conferida com o [Remnant 2 Toolkit](https://github.com/joshpayette/remnant2-toolkit)
 
 Os mods de terceiros pertencem aos seus autores. Se você é autor de algum deles e quer que seja retirado, abra uma **Issue**.
