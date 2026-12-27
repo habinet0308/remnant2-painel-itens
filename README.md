@@ -11,6 +11,7 @@ Painel para Windows que dropa itens no **Remnant 2** com um clique, sem abrir o 
 | Pasta | Conteúdo |
 |---|---|
 | `Painel Remnant 2` | O painel e o mod `PainelDrop`, que liga o painel ao jogo |
+| `Mod do console` | O arquivo `Mod do console.zip`, com tudo o que vai na pasta do jogo |
 | `Listas` | Comandos prontos para colar no console, em TXT e PDF |
 
 O painel tem 944 itens separados em abas: armas curtas, longas e corpo a corpo, armaduras, arquétipos, anéis, amuletos, relíquias, fragmentos, mutadores, características, materiais, consumíveis, munição e missão.
@@ -19,24 +20,29 @@ O painel tem 944 itens separados em abas: armas curtas, longas e corpo a corpo, 
 
 - Windows 10 ou 11
 - Remnant 2 da Steam
-- O **mod do console** (UE4SS) já instalado no jogo. Ele não está neste repositório porque é de outros autores; veja o passo 1.
+
+Todos os arquivos necessários estão aqui no repositório.
 
 ## Tutorial
 
-### 1. Instalar o mod do console
+### 1. Baixar tudo
 
-É o mesmo processo do vídeo do canal Rubão Games: [Remnant 2 - Drop de item SEM Cheat Engine](https://www.youtube.com/watch?v=0dJ_tlrb9OA).
+1. Nesta página, clique em **Code > Download ZIP**.
+2. Antes de extrair, clique com o botão direito no ZIP, abra **Propriedades**, marque **Desbloquear** (se aparecer) e confirme.
+3. Extraia em uma pasta sua, como Documentos. **Não** extraia dentro da pasta do jogo.
 
-1. Pegue o arquivo do mod no link que está nos comentários do vídeo e extraia.
-2. Feche o jogo.
-3. Abra a pasta do jogo. Na Steam: botão direito em **Remnant 2 > Gerenciar > Ver arquivos locais**.
-4. Entre em `Remnant2`, depois em `Binaries`, depois em `Win64`. O caminho costuma ser:
+### 2. Colocar o mod na pasta do jogo
+
+1. Feche o jogo.
+2. Abra a pasta do jogo. Na Steam: botão direito em **Remnant 2 > Gerenciar > Ver arquivos locais**.
+3. Entre em `Remnant2`, depois em `Binaries`, depois em `Win64`. O caminho costuma ser:
 
    ```text
    C:\Program Files (x86)\Steam\steamapps\common\Remnant2\Remnant2\Binaries\Win64
    ```
 
-5. Copie para dentro de `Win64` **tudo o que está dentro** da pasta `Arquivos do console para Remnant 2`. Copie o conteúdo, não a pasta.
+4. Na pasta que você baixou, abra `Mod do console` e depois `Mod do console.zip`.
+5. Selecione **tudo o que está dentro do zip** e copie para a pasta `Win64`. Se já tiver outros mods em UE4SS, guarde uma cópia da pasta `Mods` antes de substituir.
 
 No final, deve ficar assim:
 
@@ -49,28 +55,24 @@ Win64
 └── Mods
     ├── ConsoleCommandsMod
     ├── ConsoleEnablerMod
+    ├── PainelDrop
     ├── SummonableTraits
     └── ...
 ```
 
-6. Abra o jogo, entre no mundo e aperte **F10**. Se o console abrir, deu certo.
+6. Abra o jogo, entre no mundo e aperte **F10**. Se o console abrir, deu certo. Aperte F10 de novo até ele fechar.
 
-### 2. Baixar o painel
+### 3. Abrir o painel
 
-1. Nesta página, clique em **Code > Download ZIP**.
-2. Antes de extrair, clique com o botão direito no ZIP, abra **Propriedades**, marque **Desbloquear** (se aparecer) e confirme.
-3. Extraia em uma pasta sua, como Documentos. **Não** coloque o painel dentro da pasta do jogo.
+1. Com o jogo aberto e o personagem no mundo, abra a pasta `Painel Remnant 2` e dê dois cliques em `Abrir Painel.cmd`.
+2. Quando a luz ficar **verde** e aparecer **Pronto para dropar**, clique em **Dropar**.
 
-### 3. Ligar o painel ao jogo
-
-1. Feche o jogo.
-2. Na pasta `Painel Remnant 2`, dê dois cliques em `Abrir Painel.cmd`.
-3. Clique em **Instalar no jogo**. O botão some quando termina.
-4. Abra o jogo e entre no mundo com o personagem.
-5. Quando a luz ficar **verde** e aparecer **Pronto para dropar**, clique em **Dropar**.
+A ligação entre o painel e o jogo (`PainelDrop`) já vem dentro do zip. Se o botão **Instalar no jogo** aparecer no painel, feche o jogo, clique nele e abra o jogo de novo.
 
 <details>
-<summary>Instalar a ligação à mão, sem o botão</summary>
+<summary>Instalar só a ligação do painel, à mão</summary>
+
+Para quem já tem o mod do console funcionando:
 
 1. Copie a pasta `Painel Remnant 2\mod\PainelDrop` para dentro de `Win64\Mods`.
 2. Dentro dela, crie um arquivo vazio chamado `enabled.txt`. Confira se não ficou `enabled.txt.txt`.
@@ -83,7 +85,6 @@ Win64\Mods\PainelDrop
 ```
 
 </details>
-
 ### 4. Usar no dia a dia
 
 1. Abra o jogo e entre no mundo.
@@ -124,7 +125,7 @@ Prefira o TXT para copiar muitos comandos: alguns leitores de PDF bagunçam as q
 
 **A luz está vermelha ou amarela.** Feche e abra o jogo de novo. O mod só carrega quando o jogo abre.
 
-**"Não achei o Remnant 2 com o mod do console instalado".** Falta o passo 1, ou o jogo não é o da Steam. O painel só procura a versão da Steam.
+**"Não achei o Remnant 2 com o mod do console instalado".** Falta o passo 2, ou o jogo não é o da Steam. O painel só procura a versão da Steam.
 
 **Aparece "Entre no mundo com o personagem primeiro".** O painel não dropa no menu.
 
@@ -132,13 +133,13 @@ Prefira o TXT para copiar muitos comandos: alguns leitores de PDF bagunçam as q
 
 **A armadura não mudou com o nível.** Armadura não tem melhoria no Remnant 2, então o nível provavelmente não faz diferença.
 
-**Aparece "Fatal Error!" no jogo.** É o UE4SS avisando de uma falha. Feche o jogo e confira se o mod do console é da mesma versão do seu jogo, porque atualizações podem quebrá-lo.
+**Aparece "Fatal Error!" no jogo.** É o UE4SS avisando de uma falha. Feche e abra o jogo de novo. Se continuar, uma atualização do jogo pode ter quebrado o mod do console.
 
 **Um item não cai.** Alguns comandos vieram incompletos na lista original e podem falhar: Light Extract, Numbing Agent, Mythril Alloy, Alien Alloy e Ancient Alloy.
 
 ## Desinstalar
 
-Feche o jogo e apague a pasta `Win64\Mods\PainelDrop`. O mod do console continua funcionando.
+Feche o jogo e apague a pasta `Win64\Mods\PainelDrop`. O mod do console continua funcionando. Para tirar o mod inteiro, apague de `Win64` os itens que vieram do zip: `dwmapi.dll`, `UE4SS.dll`, `UE4SS-settings.ini` e a pasta `Mods`.
 
 ## Como funciona
 
@@ -146,6 +147,8 @@ O painel é uma janela em PowerShell (`Painel.ps1`). Ele escreve os pedidos em u
 
 ## Créditos
 
-- Listas de itens originais e pacote do console: canal [Rubão Games](https://www.youtube.com/@rubensdmr)
-- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), que permite rodar mods em Lua no jogo
+- Listas de itens originais e pacote do console: Rubão Games
+- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), que permite rodar mods em Lua no jogo (licença MIT, incluída na pasta `Mod do console`)
 - Separação das armas por tipo conferida com o [Remnant 2 Toolkit](https://github.com/joshpayette/remnant2-toolkit)
+
+Os mods de terceiros pertencem aos seus autores. Se você é autor de algum deles e quer que seja retirado, abra uma **Issue**.
