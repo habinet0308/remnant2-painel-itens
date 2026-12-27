@@ -1,0 +1,807 @@
+﻿Itens básicos que não comprometem o jogo
+
+Armas:
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/CubeGun/Weapon_CubeGun.Weapon_CubeGun_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/Enigma/Weapon_Enigma.Weapon_Enigma_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/Hellfire/Weapon_Hellfire.Weapon_Hellfire_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/Meridian/Weapon_Meridian.Weapon_Meridian_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/Nebula/Weapon_Nebula.Weapon_Nebula_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/RunePistol/Weapon_RunePistol.Weapon_RunePistol_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/Sorrow/Weapon_Sorrow.Weapon_Sorrow_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/StarShot/Weapon_StarShot.Weapon_StarShot_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/BoltDriver/Weapon_BoltDriver.Weapon_BoltDriver_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/HuntingPistol/Weapon_HuntingPistol.Weapon_HuntingPistol_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/MachinePistol/Weapon_MachinePistol.Weapon_MachinePistol_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/Magnum/Weapon_Magnum.Weapon_Magnum_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/Repeater/Weapon_Repeater.Weapon_Repeater_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/Repeater/Weapon_Repeater_Rusty.Weapon_Repeater_Rusty_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/Revolver/Weapon_Revolver.Weapon_Revolver_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/RuptureCannon/Weapon_RuptureCannon.Weapon_RuptureCannon_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/ServicePistol/Weapon_ServicePistol.Weapon_ServicePistol_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/ShortBarrel/Weapon_ShortBarrel.Weapon_ShortBarrel_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Standard/SMG/Weapon_SMG.Weapon_SMG_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/AlphaOmega/Weapon_AlphaOmega.Weapon_AlphaOmega_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Aphelion/Weapon_Aphelion.Weapon_Aphelion_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/CrescentMoon/Weapon_CrescentMoon.Weapon_CrescentMoon_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Deceit/Weapon_Deceit.Weapon_Deceit_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Merciless/Weapon_Merciless.Weapon_Merciless_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Nightfall/Weapon_Nightfall.Weapon_Nightfall_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/PlasmaCutter/Weapon_PlasmaCutter.Weapon_PlasmaCutter_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Repulsor/Weapon_Repulsor.Weapon_Repulsor_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Sagittarius/Weapon_Sagittarius.Weapon_Sagittarius_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Savior/Weapon_Savior.Weapon_Savior_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Sporebloom/Weapon_Sporebloom.Weapon_Sporebloom_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/Starkiller/Weapon_Starkiller.Weapon_Starkiller_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/TwistedArbalest/Weapon_TwistedArbalest.Weapon_TwistedArbalest_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/AssaultRifle/Weapon_AssaultRifle.Weapon_AssaultRifle_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/AutoShotgun/Weapon_AutoShotgun.Weapon_AutoShotgun_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Bow/Weapon_Bow.Weapon_Bow_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/BurstRifle/Weapon_PulseRifle.Weapon_PulseRifle_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Coachgun/Weapon_CoachGun.Weapon_CoachGun_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Crossbow/Weapon_Crossbow.Weapon_Crossbow_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Huntmaster/Weapon_Huntmaster.Weapon_Huntmaster_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/LeverAction/Weapon_LeverAction.Weapon_LeverAction_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/LeverAction/Weapon_LeverAction_Rusty.Weapon_LeverAction_Rusty_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/LMG/Weapon_LMG.Weapon_LMG_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Shotgun/Weapon_Shotgun.Weapon_Shotgun_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/Sniper_Rifle/Weapon_SniperRifle.Weapon_SniperRifle_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Standard/TommyGun/Weapon_TommyGun.Weapon_TommyGun_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/AtomSplitter/Weapon_AtomSplitter.Weapon_AtomSplitter_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/Dreamcatcher/Weapon_Dreamcatcher.Weapon_Dreamcatcher_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/FeralJudgment/Weapon_FeralJudgment.Weapon_FeralJudgment_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/Godsplitter/Weapon_Godsplitter.Weapon_Godsplitter_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/HerosSword/Weapon_HerosSword.Weapon_HerosSword_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/HuntressSpear/Weapon_HuntressSpear.Weapon_HuntressSpear_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/LabyrinthStaff/Weapon_LabyrinthStaff.Weapon_LabyrinthStaff_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/Nightshade/Weapon_Nightshade.Weapon_Nightshade_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/RedDoeStaff/Weapon_RedDoeStaff.Weapon_RedDoeStaff_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/Smolder/Weapon_Smolder.Weapon_Smolder_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/SpectralBlade/Weapon_SpectralBlade.Weapon_SpectralBlade_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/Stonebreaker/Weapon_Stonebreaker.Weapon_Stonebreaker_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/TalRatha_Hammer/Weapon_TalRatha_Hammer.Weapon_TalRatha_Hammer_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Special/WorldsEdge/Weapon_WorldsEdge.Weapon_WorldsEdge_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Claws/DecayedClaws/Weapon_DecayedClaws.Weapon_DecayedClaws_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Claws/KnuckleDusters/Weapon_KnuckleDusters.Weapon_KnuckleDusters_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Claws/RustedClaws/Weapon_Claws.Weapon_Claws_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Claws/Vice_Grips/Weapon_ViceGrips.Weapon_ViceGrips_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Flail/Flail_Steel_Base/Weapon_Flail.Weapon_Flail_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Flail/OrnateFlail/Weapon_OrnateFlail.Weapon_OrnateFlail_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/GreatSword/IronGreatsword/Weapon_Greatsword.Weapon_Greatsword_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/GreatSword/RoyalBroadsword/Weapon_RoyalBroadsword.Weapon_RoyalBroadsword_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Hammer/AtomSmasher/Weapon_AtomSmasher.Weapon_AtomSmasher_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Hammer/Hammer/Weapon_Hammer.Weapon_Hammer_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Hatchet/BoneChopper/Weapon_BoneChopper.Weapon_BoneChopper_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Hatchet/Hatchet/Weapon_Hatchet.Weapon_Hatchet_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Hatchet/KrellAxe/Weapon_KrellAxe.Weapon_KrellAxe_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Katana/EdgeOfTheForest/Weapon_EdgeOfTheForest.Weapon_EdgeOfTheForest_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Katana/Katana/Weapon_Katana.Weapon_Katana_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Spear/RebellionSpear/Weapon_RebellionSpear.Weapon_RebellionSpear_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Spear/Spear/Weapon_Spear.Weapon_Spear_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Staff/Weapon_Staff.Weapon_Staff_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Sword/AssassinsDagger/Weapon_AssassinsDagger.Weapon_AssassinsDagger_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Sword/BladeOfGul/Weapon_BladeOfGul.Weapon_BladeOfGul_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Sword/OrnateBlade/Weapon_OrnateBlade.Weapon_OrnateBlade_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/Melee/Standard/Sword/Sword/Weapon_Sword.Weapon_Sword_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Anguish/Weapon_Anguish.Weapon_Anguish_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Buster/Weapon_SparkFire.Weapon_SparkFire_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Melee/Scythe/Scythe/Weapon_Scythe.Weapon_Scythe_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Melee/Scythe/Scythe_Ritualist/Weapon_RitualistScythe.Weapon_RitualistScythe_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Monarch/Blueprints/Weapon_Monarch.Weapon_Monarch_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Melee/Special/Wrathbringer/Weapon_Wrathbringer.Weapon_Wrathbringer_C 1 1 250|
+summon /Game/World_DLC1/Items/Weapons/Melee/Special/AbyssalHook/Weapon_AbyssalHook.Weapon_AbyssalHook_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/Polygun/Weapon_Polygun.Weapon_Polygun_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/Monolith/Weapon_Monolith.Weapon_Monolith_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/Thorn/Weapon_Thorn.Weapon_Thorn_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/TrinityCrossbow/Weapon_TrinityCrossbow.Weapon_TrinityCrossbow_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/Flail_Mirage/Weapon_Mirage.Weapon_Mirage_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/CrystalStaff/Weapon_CrystalStaff.Weapon_CrystalStaff_C 1 1 250|
+summon /Game/World_DLC2/Items/Weapons/BasicShovel/Weapon_BasicShovel.Weapon_BasicShovel_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/CorruptedMeridian/Weapon_CorruptedMeridian.Weapon_CorruptedMeridian_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/HandGuns/Special/CorruptedRunePistol/Weapon_CorruptedRunePistol.Weapon_CorruptedRunePistol_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/CorruptedDeceit/Weapon_CorruptedDeceit.Weapon_CorruptedDeceit_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/CorruptedAphelion/Weapon_CorruptedAphelion.Weapon_CorruptedAphelion_C 1 1 250|
+summon /Game/World_Base/Items/Weapons/LongGuns/Special/CorruptedMerciless/Weapon_CorruptedMerciless.Weapon_CorruptedMerciless_C 1 1 250|
+summon /Game/Events/Valentines/Items/Weapons/CorruptedCubeGun/Weapon_CorruptedCubeGun.Weapon_CorruptedCubeGun_C 1 1 250|
+summon /Game/Events/Valentines/Items/Weapons/Corrupted_Savior/Weapon_CorruptedSavior.Weapon_CorruptedSavior_C 1 1 250|
+summon /Game/Events/Valentines/Items/Weapons/CorruptedNebula/Weapon_CorruptedNebula.Weapon_CorruptedNebula_C 1 1 250|
+summon /Game/Events/Valentines/Items/Weapons/CorruptedSorrow/Weapon_CorruptedSorrow.Weapon_CorruptedSorrow_C 1 1 250|
+summon /Game/Events/Valentines/Items/Weapons/CorruptedTwistedArbalest/Weapon_CorruptedTwistedArbalest.Weapon_CorruptedTwistedArbalest_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/HarvesterScythe/Weapon_HarvesterScythe.Weapon_HarvesterScythe_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/RepairTool/Weapon_RepairTool.Weapon_RepairTool_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/BlackGreatsword/Weapon_BlackGreatsword.Weapon_BlackGreatsword_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/DarkMatterGauntlets/Weapon_DarkMatterGauntlets.Weapon_DarkMatterGauntlets_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/Genesis/Weapon_Genesis.Weapon_Genesis_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/Monorail/Weapon_Monorail.Weapon_Monorail_C 1 1 250|
+summon /Game/World_DLC3/Items/Weapons/Redeemer/Weapon_Redeemer.Weapon_Redeemer_C 1 1 250|
+
+Mutadores:
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Dervish/MetaGem_Dervish.MetaGem_Dervish_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Disengage/MetaGem_Disengage.MetaGem_Disengage_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Misfortune/MetaGem_Misfortune.MetaGem_Misfortune_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Overdrive/MetaGem_Overdrive.MetaGem_Overdrive_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Reinvigorate/MetaGem_Reinvigorate.MetaGem_Reinvigorate_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Resentment/MetaGem_Resentment.MetaGem_Resentment_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/ShieldBreaker/MetaGem_ShieldBreaker.MetaGem_ShieldBreaker_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Steadfast/MetaGem_Steadfast.MetaGem_Steadfast_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Striker/MetaGem_Striker.MetaGem_Striker_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Transferrence/MetaGem_Transference.MetaGem_Transference_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/VampireBlade/MetaGem_VampireBlade.MetaGem_VampireBlade_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/VengefulStrike/MetaGem_VengefulStrike.MetaGem_VengefulStrike_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/WeaponLord/MetaGem_WeaponLord.MetaGem_WeaponLord_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Bandit/MetaGem_Bandit.MetaGem_Bandit_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Battery/MetaGem_Battery.MetaGem_Battery_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Bulletweaver/MetaGem_Bulletweaver.MetaGem_Bulletweaver_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/DeadlyCalm/MetaGem_DeadlyCalm.MetaGem_DeadlyCalm_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Extender/MetaGem_Extender.MetaGem_Extender_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Failsafe/MetaGem_Failsafe.MetaGem_Failsafe_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Feedback/MetaGem_Feedback.MetaGem_Feedback_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/GhostShell/MetaGem_GhostShell.MetaGem_GhostShell_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Harmonizer/MetaGem_Harmonizer.MetaGem_Harmonizer_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Lithely/MetaGem_Lithely.MetaGem_Lithely_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Momentum/MetaGem_Momentum.MetaGem_Momentum_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Refunder/MetaGem_Refunder.MetaGem_Refunder_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Slayer/MetaGem_Slayer.MetaGem_Slayer_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Supercharger/MetaGem_Supercharger.MetaGem_Supercharger_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Timewave/MetaGem_Timewave.MetaGem_Timewave_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Transpose/MetaGem_Transpose.MetaGem_Transpose_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/TwistingWounds/MetaGem_TwistingWounds.MetaGem_TwistingWounds_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Melee/Executor/MetaGem_Executor.MetaGem_Executor_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Melee/Guts/MetaGem_Guts.MetaGem_Guts_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Melee/TaintedBlade/MetaGem_TaintedBlade.MetaGem_TaintedBlade_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Ranged/Dreadful/MetaGem_Dreadful.MetaGem_Dreadful_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Ranged/FetidWounds/MetaGem_FetidWounds.MetaGem_FetidWounds_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Ranged/Maelstrom/MetaGem_Maelstrom.MetaGem_Maelstrom_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Ranged/Prophecy/MetaGem_Prophecy.MetaGem_Prophecy_C 1 1 10|
+summon /Game/World_DLC1/Items/Gems/Ranged/Sleeper/MetaGem_Sleeper.MetaGem_Sleeper_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Topheavy/MetaGem_Topheavy.MetaGem_Topheavy_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Bottomheavy/MetaGem_Bottomheavy.MetaGem_Bottomheavy_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/BottomFeeder/MetaGem_BottomFeeder.MetaGem_BottomFeeder_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Killswitch/MetaGem_Killswitch.MetaGem_Killswitch_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/SequencedShot/MetaGem_SequencedShot.MetaGem_SequencedShot_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/Ingenuity/MetaGem_Ingenuity.MetaGem_Ingenuity_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Ranged/MetaGems/SpiritHealer/MetaGem_SpiritHealer.MetaGem_SpiritHealer_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Edgelord/MetaGem_Edgelord.MetaGem_Edgelord_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Latency/MetaGem_Latency.MetaGem_Latency_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Opportunist/MetaGem_Opportunist.MetaGem_Opportunist_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Shocker/MetaGem_Shocker.MetaGem_Shocker_C 1 1 10|
+summon /Game/World_Base/Items/Gems/Melee/MetaGems/Stormbringer/MetaGem_Stormbringer.MetaGem_Stormbringer_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Melee/BattleMage/MetaGem_BattleMage.MetaGem_BattleMage_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Melee/Gladiator/MetaGem_Gladiator.MetaGem_Gladiator_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/PressurePoint/MetaGem_PressurePoint.MetaGem_PressurePoint_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/FarSighted/MetaGem_FarSighted.MetaGem_FarSighted_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/SearingWounds/MetaGem_SearingWounds.MetaGem_SearingWounds_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/Spellweaver/MetaGem_Spellweaver.MetaGem_Spellweaver_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/ThousandCuts/MetaGem_ThousandCuts.MetaGem_ThousandCuts_C 1 1 10|
+summon /Game/World_DLC2/Items/Gems/Ranged/NearSighted/MetaGem_NearSighted.MetaGem_NearSighted_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Melee/HyperCharger/MetaGem_HyperCharger.MetaGem_HyperCharger_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Melee/VolatileStrike/MetaGem_VolatileStrike.MetaGem_VolatileStrike_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/ChargedWounds/MetaGem_ChargedWounds.MetaGem_ChargedWounds_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/Detonator/MetaGem_Detonator.MetaGem_Detonator_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/HiddenPower/MetaGem_HiddenPower.MetaGem_HiddenPower_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/Insulator/MetaGem_Insulator.MetaGem_Insulator_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/Repercussion/MetaGem_Repercussion.MetaGem_Repercussion_C 1 1 10|
+summon /Game/World_DLC3/Items/Gems/Ranged/SuperHeated/MetaGem_SuperHeated.MetaGem_SuperHeated_C 1 1 10|
+
+Anéis:
+summon /Game/World_Base/Items/Trinkets/Rings/01_Graveyard/RingOfTheAdmiral/Ring_RingOfTheAdmiral.Ring_RingOfTheAdmiral_C|
+summon /Game/World_Base/Items/Trinkets/Rings/02_OnHold/ProvisionerRing/Ring_ProvisionerRing.Ring_ProvisionerRing_C|
+summon /Game/World_Base/Items/Trinkets/Rings/AkariWarBand/Ring_AkariWarBand.Ring_AkariWarBand_C|
+summon /Game/World_Base/Items/Trinkets/Rings/AmberMoonstone/Ring_AmberMoonstone.Ring_AmberMoonstone_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BandOfAccord/Ring_BandOfAccord.Ring_BandOfAccord_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BlackCatBand/Ring_BlackCatBand.Ring_BlackCatBand_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BlessedRing/Ring_BlessedRing.Ring_BlessedRing_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BlessedRing/Ring_BlessedRing_Inpsect.Ring_BlessedRing_Inpsect_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BraidedThorns/Ring_BraidedThorns.Ring_BraidedThorns_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BrightSteelRing/Ring_BrightSteelRing.Ring_BrightSteelRing_C|
+summon /Game/World_Base/Items/Trinkets/Rings/BurdenOfTheGambler/Ring_BurdenOfTheGambler.Ring_BurdenOfTheGambler_C|
+summon /Game/World_Base/Items/Trinkets/Rings/CompulsionLoop/Ring_CompulsionLoop.Ring_CompulsionLoop_C|
+summon /Game/World_Base/Items/Trinkets/Rings/DeceiversBand/Ring_DeceiversBand.Ring_DeceiversBand_C|
+summon /Game/World_Base/Items/Trinkets/Rings/DevouringLoop/Ring_DevouringLoop.Ring_DevouringLoop_C|
+summon /Game/World_Base/Items/Trinkets/Rings/DranScavengerSigil/Ring_DranScavengerSigil.Ring_DranScavengerSigil_C|
+summon /Game/World_Base/Items/Trinkets/Rings/DrzyrSniperSigil/Ring_DrzyrSniperSigil.Ring_DrzyrSniperSigil_C|
+summon /Game/World_Base/Items/Trinkets/Rings/GunslingersRing/Ring_GunslingersRing.Ring_GunslingersRing_C|
+summon /Game/World_Base/Items/Trinkets/Rings/PanMageSigil/Ring_PanMageSigil.Ring_PanMageSigil_C|
+summon /Game/World_Base/Items/Trinkets/Rings/RockOfAnguish/Ring_RockOfAnguish.Ring_RockOfAnguish_C|
+summon /Game/World_Base/Items/Trinkets/Rings/TarnishedRing/Ring_TarnishedRing.Ring_TarnishedRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/AlchemyStone/Ring_AlchemyStone.Ring_AlchemyStone_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/AlumniRing/Ring_AlumniRing.Ring_AlumniRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/AssassinsSeal/Ring_AssassinsSeal.Ring_AssassinsSeal_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/BlackPawnStamp/Ring_BlackPawnStamp.Ring_BlackPawnStamp_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/BoosterRing/Ring_BoosterRing.Ring_BoosterRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/BurdenOfTheDivine/Ring_BurdenOfTheDivine.Ring_BurdenOfTheDivine_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/BurdenOfTheWarlock/Ring_BurdenOfTheWarlock.Ring_BurdenOfTheWarlock_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/CatalogersJewel/Ring_CatalogersJewel.Ring_CatalogersJewel_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/DrakestonePearl/Ring_DrakestonePearl.Ring_DrakestonePearl_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/DranMemento/Ring_DranMemento.Ring_DranMemento_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/DranShamanRing/Ring_FaeShamanRing.Ring_FaeShamanRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/DreadFont/Ring_DreadFont.Ring_DreadFont_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaeBruiserRing/Ring_FaeBruiserRing.Ring_FaeBruiserRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaeHunterRing/Ring_FaeHunterRing.Ring_FaeHunterRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaelinsSigil/Ring_FaelinsSigil.Ring_FaelinsSigil_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaeProtectorSignet/Ring_FaeProtectorSignet.Ring_FaeProtectorSignet_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaerinsSigil/Ring_FaerinsSigil.Ring_FaerinsSigil_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FaeWarriorRing/Ring_FaeWarriorRing.Ring_FaeWarriorRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FeastmastersSignet/Ring_FeastmastersSignet.Ring_FeastmastersSignet_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/FireStone/Ring_FireStone.Ring_FireStone_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/GameMastersPride/Ring_GameMastersPride.Ring_GameMastersPride_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/GroundingStone/Ring_GroundingStone.Ring_GroundingStone_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/HexWard/Ring_HexWard.Ring_HexWard_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/OutcastRing/Ring_OutcastRing.Ring_OutcastRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/RingOfGrace/Ring_RingOfGrace.Ring_RingOfGrace_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/RingOfRetribution/Ring_RingOfRetribution.Ring_RingOfRetribution_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/RingOfTheRobust/Ring_RingOfTheRobust.Ring_RingOfTheRobust_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/RustedHeirloom/Ring_RustedHeirloom.Ring_RustedHeirloom_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/SapphireDreamstone/Ring_SapphireDreamstone.Ring_SapphireDreamstone_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/ShinyHogLure/Ring_ShinyHogLure.Ring_ShinyHogLure_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/SingedRing/Ring_SingedRing.Ring_SingedRing_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/StockpileDelayLoop/Ring_StockpileCharger.Ring_StockpileCharger_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/StoneOfMalevolence/Ring_StoneOfMalevolence.Ring_StoneOfMalevolence_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/StreamCoupler/Ring_StreamCoupler.Ring_StreamCoupler_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/StrongArmBand/Ring_StrongArmBand.Ring_StrongArmBand_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/TimekeepersJewel/Ring_TimekeepersJewel.Ring_TimekeepersJewel_C|
+summon /Game/World_Fae/Items/Trinkets/Rings/WhitePawnStamp/Ring_WhitePawnStamp.Ring_WhitePawnStamp_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/ArchersCrest/Ring_ArchersCrest.Ring_ArchersCrest_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BandBand/Ring_BandBand.Ring_BandBand_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BerserkersCrest/Ring_BerserkersCrest.Ring_BerserkersCrest_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BloodJewel/Ring_BloodJewel.Ring_BloodJewel_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BloodTingedRing/Ring_BloodTingedRing.Ring_BloodTingedRing_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BurdenOfTheFollower/Ring_BurdenOfTheFollower.Ring_BurdenOfTheFollower_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/BurdenoftheRebel/Ring_BurdenOfTheRebel.Ring_BurdenOfTheRebel_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/CaptainsInsignia/Ring_CaptainsInsignia.Ring_CaptainsInsignia_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/CelerityStone/Ring_CelerityStone.Ring_CelerityStone_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/EndairasEndlessLoop/Ring_EndairasEndlessLoop.Ring_EndairasEndlessLoop_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/FrivolousBand/Ring_FrivolousBand.Ring_FrivolousBand_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/GuardiansRing/Ring_GuardiansRing.Ring_GuardiansRing_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/HardenedCoil/Ring_HardenedCoil.Ring_HardenedCoil_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/HeartOfTheWolf/Ring_HeartOfTheWolf.Ring_HeartOfTheWolf_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/LithicSignet/Ring_LithicSignet.Ring_LithicSignet_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/LodestoneRing/Ring_LodestoneRing.Ring_LodestoneRing_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/PoisonStone/Ring_AcidStone.Ring_AcidStone_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/RestrictionCord/Ring_RestrictionCord.Ring_RestrictionCord_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/RingOfDiversion/Ring_RingOfDiversion.Ring_RingOfDiversion_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/RingOfOmens/Ring_RingOfOmens.Ring_RingOfOmens_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/RingOfTheForestSpirit/Ring_RingOfTheForestSpirit.Ring_RingOfTheForestSpirit_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/Rotward/Ring_Rotward.Ring_Rotward_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SageStone/Ring_Sagestone.Ring_Sagestone_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SealOfTheEmpress/Ring_SealOfTheEmpress.Ring_SealOfTheEmpress_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SlayersCrest/Ring_SlayersCrest.Ring_SlayersCrest_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SoulGuard/Ring_SoulGuard.Ring_SoulGuard_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SoulLink/Ring_SoulLink.Ring_SoulLink_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/SpiritStone/Ring_SpiritStone.Ring_SpiritStone_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/StoneofBalance/Ring_StoneOfBalance.Ring_StoneOfBalance_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/TearOfKaeula/Ring_TearOfKaeula.Ring_TearOfKaeula_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/TempestConduit/Ring_TempestConduit.Ring_TempestConduit_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/TombDwellersRing/Ring_TombDwellersRing.Ring_TombDwellersRing_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/VestigeOfPower/Ring_VestigeOfPower.Ring_VestigeOfPower_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/WaxSealedRing/Ring_WaxSealedRing.Ring_WaxSealedRing_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/WindHollowCirclet/Ring_WindHollowCirclet.Ring_WindHollowCirclet_C|
+summon /Game/World_Jungle/Items/Trinkets/Rings/ZoheesRing/Ring_ZoheesRing.Ring_ZoheesRing_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Rings/BisectedRing/Ring_BisectedRing.Ring_BisectedRing_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Rings/DenseSiliconRing/Ring_DenseSiliconRing.Ring_DenseSiliconRing_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Rings/EncryptedLoop/Ring_EncryptedLoop.Ring_EncryptedLoop_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Rings/ShardBandedRing/Ring_ShardBandedRing.Ring_ShardBandedRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/BlackoutRing/Ring_BlackoutRing.Ring_BlackoutRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/BlastingCapRing/Ring_BlastingCapRing.Ring_BlastingCapRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/BurdenOfTheMariner/Ring_BurdenOfTheMariner.Ring_BurdenOfTheMariner_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/BurdenOfTheStargazer/Ring_BurdenOfTheStargazer.Ring_BurdenOfTheStargazer_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/ConservationSeal/Ring_ConservationSeal.Ring_ConservationSeal_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/ConstantVariableRing/Ring_ConstantVariableRing.Ring_ConstantVariableRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/DeepPocketRing/Ring_DeepPocketRing.Ring_DeepPocketRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/DefensiveActionLoop/Ring_DefensiveActionLoop.Ring_DefensiveActionLoop_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/DowngradedRing/Ring_DowngradedRing.Ring_DowngradedRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/ExcessCoil/Ring_ExcessCoil.Ring_ExcessCoil_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/FeedbackLoop/Ring_FeedbackLoop.Ring_FeedbackLoop_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/FocusedJewel/Ring_FocusedJewel.Ring_FocusedJewel_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/GalvanizedResupplyBand/Ring_GalvanizedResupplyBand.Ring_GalvanizedResupplyBand_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/GeneratingBand/Ring_GeneratingBand.Ring_GeneratingBand_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/HardcoreMetalBand/Ring_HardcoreMetalBand.Ring_HardcoreMetalBand_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/LowYieldRecoveryRing/Ring_LowYieldRecoveryRing.Ring_LowYieldRecoveryRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/MetalDriver/Ring_MetalDriver.Ring_MetalDriver_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/MeteoriteShardRing/Ring_MeteoriteShardRing.Ring_MeteoriteShardRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/Microcompressor/Ring_Microcompressor.Ring_Microcompressor_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/MomentumDriver/Ring_MomentumDriver.Ring_MomentumDriver_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/PointFocusRing/Ring_PointFocusRing.Ring_PointFocusRing_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/PowerSaver/Ring_PowerSaver.Ring_PowerSaver_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/PropulsionLoop/Ring_PropulsionLoop.Ring_PropulsionLoop_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/ReroutingCable/Ring_ReroutingCable.Ring_ReroutingCable_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/ReserveBoostingGem/Ring_ReserveBoostingGem.Ring_ReserveBoostingGem_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/RingOfCrisis/Ring_RingOfCrisis.Ring_RingOfCrisis_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/RingOfDeflection/Ring_RingOfDeflection.Ring_RingOfDeflection_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/RingOfRestocking/Ring_RingOfRestocking.Ring_RingOfRestocking_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/StoneOfContinuance/Ring_StoneOfContinuance.Ring_StoneOfContinuance_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/StoneOfExpanse/Ring_StoneOfExpanse.Ring_StoneOfExpanse_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/SubterfugeLink/Ring_SubterfugeLink.Ring_SubterfugeLink_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/SuppressionWard/Ring_SuppressionWard.Ring_SuppressionWard_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/TargetingJewel/Ring_TargetingJewel.Ring_TargetingJewel_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/TightlyWoundCoil/Ring_TightlyWoundCoil.Ring_TightlyWoundCoil_C|
+summon /Game/World_Nerud/Items/Trinkets/Rings/VacuumSeal/Ring_VacuumSeal.Ring_VacuumSeal_C|
+summon /Game/World_Root/Items/Trinkets/Rings/AnastasijasInspiration/Ring_AnastasijasInspiration.Ring_AnastasijasInspiration_C|
+summon /Game/World_Root/Items/Trinkets/Rings/BurdenOfTheAudacious/Ring_BurdenOfTheAudacious.Ring_BurdenOfTheAudacious_C|
+summon /Game/World_Root/Items/Trinkets/Rings/BurdenOfTheDestroyer/Ring_BurdenOfTheDestroyer.Ring_BurdenOfTheDestroyer_C|
+summon /Game/World_Root/Items/Trinkets/Rings/DeadKingsMemento/Ring_DeadKingsMemento.Ring_DeadKingsMemento_C|
+summon /Game/World_Root/Items/Trinkets/Rings/DyingEmber/Ring_DyingEmber.Ring_DyingEmber_C|
+summon /Game/World_Root/Items/Trinkets/Rings/FlyweightsSting/Ring_FlyweightsSting.Ring_FlyweightsSting_C|
+summon /Game/World_Root/Items/Trinkets/Rings/HaymakersRing/Ring_HaymakersRing.Ring_HaymakersRing_C|
+summon /Game/World_Root/Items/Trinkets/Rings/KineticCycleStone/Ring_KineticCycleStone.Ring_KineticCycleStone_C|
+summon /Game/World_Root/Items/Trinkets/Rings/MechanicsCog/Ring_MechanicsCog.Ring_MechanicsCog_C|
+summon /Game/World_Root/Items/Trinkets/Rings/ProbabilityCord/Ring_ProbabilityCord.Ring_ProbabilityCord_C|
+summon /Game/World_Root/Items/Trinkets/Rings/ReapingStone/Ring_ReapingStone.Ring_ReapingStone_C|
+summon /Game/World_Root/Items/Trinkets/Rings/RingOfFlawedBeauty/Ring_RingOfFlawedBeauty.Ring_RingOfFlawedBeauty_C|
+summon /Game/World_Root/Items/Trinkets/Rings/ZaniasMalice/Ring_ZaniasMalice.Ring_ZaniasMalice_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/AtaeriiBooster/Ring_ATaeriiBooster.Ring_ATaeriiBooster_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/AtonementFold/Ring_AtonementFold.Ring_AtonementFold_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BandOfTheFanatic/Ring_BandOfTheFanatic.Ring_BandOfTheFanatic_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BitterMemento/Ring_BitterMemento.Ring_BitterMemento_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BrawlersPride/Ring_BrawlersPride.Ring_BrawlersPride_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BridgeWardensCrest/Ring_BridgeWardensCrest.Ring_BridgeWardensCrest_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BurdenOfTheDeparted/Ring_BurdenOfTheDeparted.Ring_BurdenOfTheDeparted_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/BurdenOfTheSciolist/Ring_BurdenOfTheSciolist.Ring_BurdenOfTheSciolist_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/CrimsonDreamstone/Ring_CrimsonDreamstone.Ring_CrimsonDreamstone_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/DigestedHogLure/Ring_DigestedHogLure.Ring_DigestedHogLure_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/DriedClayRing/Ring_DriedClayRing.Ring_DriedClayRing_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/ElevatedRing/Ring_ElevatedRing.Ring_ElevatedRing_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/JewelOfTheBeholden/Ring_JewelOfTheBeholden.Ring_JewelOfTheBeholden_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/LightHouseKeepersRing/Ring_LightHouseKeepersRing.Ring_LightHouseKeepersRing_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/Offering_Stone/Ring_OfferingStone.Ring_OfferingStone_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/PainlessObsidian/Ring_PainlessObsidian.Ring_PainlessObsidian_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/PowerComplex/Ring_PowerComplex.Ring_PowerComplex_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/RedRingofDeath/Ring_RedRingOfDeath.Ring_RedRingOfDeath_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/RingOfInfiniteDamage/Ring_RingOfInfiniteDamage.Ring_RingOfInfiniteDamage_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/RingOfTheCastaway/Ring_RingOfTheCastaway.Ring_RingOfTheCastaway_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/RingOfTheVain/Ring_RingOfTheVain.Ring_RingOfTheVain_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/ShadowOfMisery/Ring_ShadowOfMisery.Ring_ShadowOfMisery_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/ShaedStone/Ring_ShaedStone.Ring_ShaedStone_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/SoulShard/Ring_SoulShard.Ring_SoulShard_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/WhiteGlassBead/Ring_WhiteGlassBead.Ring_WhiteGlassBead_C|
+summon /Game/World_DLC1/Items/Trinkets/Rings/WoodRing/Ring_WoodRing.Ring_WoodRing_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/SealedResinLoop/Ring_SealedResinLoop.Ring_SealedResinLoop_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/RingOfOrdnance/Ring_RingOfOrdnance.Ring_RingOfOrdnance_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/SoulFeast/Ring_SoulFeast.Ring_SoulFeast_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/LeakingGemstone/Ring_LeakingGemstone.Ring_LeakingGemstone_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/KolketEyelet/Ring_KolketEyelet.Ring_KolketEyelet_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/FloodlitDiamond/Ring_FloodlitDiamond.Ring_FloodlitDiamond_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/ClosedLoop/Ring_ClosedLoop.Ring_ClosedLoop_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/ConjurersCircle/Ring_ConjurersCircle.Ring_ConjurersCircle_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/DarkSeaArmadaCrest/Ring_DarkSeaArmadaCrest.Ring_DarkSeaArmadaCrest_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/BlackSpinel/Ring_BlackSpinel.Ring_BlackSpinel_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/PanWarBand/Ring_PanWarBand.Ring_PanWarBand_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/BurdenOfTheMason/Ring_BurdenOfTheMason.Ring_BurdenOfTheMason_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/BloodlessKingsVow/Ring_BloodlessKingsVow.Ring_BloodlessKingsVow_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/RingOfSpirits/Ring_RingOfSpirits.Ring_RingOfSpirits_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/GulSignet/Ring_GulSignet.Ring_GulSignet_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/FeatheryBinding/Ring_FeatheryBinding.Ring_FeatheryBinding_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/MarkOfTheDestroyer/Ring_MarkOfTheDestroyer.Ring_MarkOfTheDestroyer_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/ThalosEyelet/Ring_ThalosEyelet.Ring_ThalosEyelet_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/RallyBand/Ring_RallyBand.Ring_RallyBand_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/TearOfLydusa/Ring_TearOfLydusa.Ring_TearOfLydusa_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/TokenOfFavor/Ring_TokenOfFavor.Ring_TokenOfFavor_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/RavagersBargain/Ring_RavagersBargain.Ring_RavagersBargain_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/MatriarchsRing/Ring_MatriarchsRing.Ring_MatriarchsRing_C|
+summon /Game/World_DLC2/Items/Trinkets/Rings/BurdenOfTheMesmer/Ring_BurdenOfTheMesmer.Ring_BurdenOfTheMesmer_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/BreachAccelerator/Ring_BreachAccelerator.Ring_BreachAccelerator_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/BurdenOfTheExcavator/Ring_BurdenOfTheExcavator.Ring_BurdenOfTheExcavator_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/BurdenOfTheProtector/Ring_BurdenOfTheProtector.Ring_BurdenOfTheProtector_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/BypassPrimer/Ring_BypassPrimer.Ring_BypassPrimer_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/ClearHalo/Ring_ClearHalo.Ring_ClearHalo_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/CombatShieldGenerator/Ring_CombatShieldGenerator.Ring_CombatShieldGenerator_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/CustodiansBastion/Ring_CustodiansBastion.Ring_CustodiansBastion_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/DemolitionCoil/Ring_DemolitionCoil.Ring_DemolitionCoil_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/DetonatingCord/Ring_DetonatingCord.Ring_DetonatingCord_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/DisasterConverter/Ring_DisasterConverter.Ring_DisasterConverter_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/EmpoweringLoop/Ring_EmpoweringLoop.Ring_EmpoweringLoop_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/FeedingTube/Ring_FeedingTube.Ring_FeedingTube_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/ForceMultiplier/Ring_ForceMultiplier.Ring_ForceMultiplier_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/ImpactAugment/Ring_ImpactAugment.Ring_ImpactAugment_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/InfinityPocket/Ring_InfinityPocket.Ring_InfinityPocket_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/MortalCoil/Ring_MortalCoil.Ring_MortalCoil_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/NanoFiberStrand/Ring_NanoFiberStrand.Ring_NanoFiberStrand_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/NightmareSigil/Ring_NightmareSigil.Ring_NightmareSigil_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/RingOfAshes/Ring_RingOfAshes.Ring_RingOfAshes_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/RingOfBones/Ring_RingOfBones.Ring_RingOfBones_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/SecurityHalfMeasure/Ring_SecurityHalfMeasure.Ring_SecurityHalfMeasure_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/ShieldAlternator/Ring_ShieldAlternator.Ring_ShieldAlternator_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/SiphonFilter/Ring_SiphonFilter.Ring_SiphonFilter_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/SpiritAlternator/Ring_SpiritAlternator.Ring_SpiritAlternator_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/StoneOfRevelation/Ring_StoneOfRevelation.Ring_StoneOfRevelation_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/StrandOfSinew/Ring_StrandOfSinew.Ring_StrandOfSinew_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/SymbolOfRoyalty/Ring_SymbolOfRoyalty.Ring_SymbolOfRoyalty_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/ToleranceBand/Ring_ToleranceBand.Ring_ToleranceBand_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/TransientCord/Ring_TransientCord.Ring_TransientCord_C|
+summon /Game/World_DLC3/Items/Trinkets/Rings/Wiredinhibitor/Ring_Wiredinhibitor.Ring_Wiredinhibitor_C|
+
+Amuletos:
+summon /Game/World_Base/Items/Trinkets/Amulets/ButchersFetish/Amulet_ButchersFetish.Amulet_ButchersFetish_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/DaredevilsCharm/Amulet_DaredevilsCharm.Amulet_DaredevilsCharm_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/GunslingersCharm/Amulet_GunslingersCharm.Amulet_GunslingersCharm_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/LetosAmulet/Amulet_LetosAmulet.Amulet_LetosAmulet_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/NightmareSpiral/Amulet_NightmareSpiral.Amulet_NightmareSpiral_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/OnyxPendulum/Amulet_OnyxPendulum.Amulet_OnyxPendulum_C|
+summon /Game/World_Base/Items/Trinkets/Amulets/TwistedIdol/Amulet_TwistedIdol.Amulet_TwistedIdol_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/ChainsOfAmplification/Amulet_ChainsOfAmplification.Amulet_ChainsOfAmplification_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/CleansingStone/Amulet_CleansingStone.Amulet_CleansingStone_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/ConductivePadding/Amulet_ShockDevice.Amulet_ShockDevice_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/EffigyPendant/Amulet_EffigyPendant.Amulet_EffigyPendant_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/GoldenRibbon/Amulet_GoldenRibbon.Amulet_GoldenRibbon_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/IndignantFetish/Amulet_IndignantFetish.Amulet_IndignantFetish_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/JestersBell/Amulet_JestersBell.Amulet_JestersBell_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/NeckboneNecklace/Amulet_NeckboneNecklace.Amulet_NeckboneNecklace_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/NightweaversGrudge/Amulet_NightweaversGrudge.Amulet_NightweaversGrudge_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/NimuesRibbon/Amulet_NimuesRibbon.Amulet_NimuesRibbon_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/OneEyedJokerIdol/Amulet_OneEyedJokerIdol.Amulet_OneEyedJokerIdol_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/OneTrueKingSigil/Amulet_OneTrueKingSigil.Amulet_OneTrueKingSigil_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/ShadeBloomFloret/Amulet_ShadeBloomCrystal.Amulet_ShadeBloomCrystal_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/SilverRibbon/Amulet_SilverRibbon.Amulet_SilverRibbon_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/SpiritWispAmulet/Amulet_SpiritWispAmulet.Amulet_SpiritWispAmulet_C|
+summon /Game/World_Fae/Items/Trinkets/Amulets/WeightlessWeight/Amulet_WeightlessWeight.Amulet_WeightlessWeight_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/DeathsEmbrace/Amulet_DeathsEmbrace.Amulet_DeathsEmbrace_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/DownwardSpiral/Amulet_DownwardSpiral.Amulet_DownwardSpiral_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/FullMoonCirclet/Amulet_FullMoonCirclet.Amulet_FullMoonCirclet_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/HallowedEgg/Amulet_HallowedEgg.Amulet_HallowedEgg_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/KuriKuriCharm/Amulet_KuriKuriCharm.Amulet_KuriKuriCharm_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/LaemirCenser/Amulet_LaemirCenser.Amulet_LaemirCenser_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/MatriarchsInsignia/Amulet_MatriarchsInsignia.Amulet_MatriarchsInsignia_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/NecklaceOfFlowingLife/Amulet_NecklaceOfFlowingLife.Amulet_NecklaceOfFlowingLife_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/NecklaceOfSumpremacy/Amulet_NecklaceOfSupremacy.Amulet_NecklaceOfSupremacy_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/RavagersMark/Amulet_RavagersMark.Amulet_RavagersMark_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/RedDoeSigil/Amulet_RedDoeSigil.Amulet_RedDoeSigil_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/ScavengersBauble/Amulet_ScavengersBauble.Amulet_ScavengersBauble_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/SoulAnchor/Amulet_SoulAnchor.Amulet_SoulAnchor_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/StalkersBrand/Amulet_StalkersBrand.Amulet_StalkersBrand_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/TalismanOfTheSun/Amulet_TalismanOfTheSun.Amulet_TalismanOfTheSun_C|
+summon /Game/World_Jungle/Items/Trinkets/Amulets/VengeanceIdol/Amulet_VengeanceIdol.Amulet_VengeanceIdol_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Amulets/EnergizedNeckCoil/Amulet_EnergizedNeckCoil.Amulet_EnergizedNeckCoil_C|
+summon /Game/World_Labyrinth/Items/Trinkets/Amulets/GunfireSecurityLanyard/Amulet_GunfireSecurityLanyard.Amulet_GunfireSecurityLanyard_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/CoreBooster/Amulet_CoreBooster.Amulet_CoreBooster_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/DetonationTrigger/Amulet_DetonationTrigger.Amulet_DetonationTrigger_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/DifferenceEngine/Amulet_DifferenceEngine.Amulet_DifferenceEngine_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/EffluviumEnhancer/Amulet_EffluviumEnhancer.Amulet_EffluviumEnhancer_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/EmergencySwitch/Amulet_EmergencySwitch.Amulet_EmergencySwitch_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/EnergyDiverter/Amulet_EnergyDiverter.Amulet_EnergyDiverter_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/Hyperconductor/Amulet_Hyperconductor.Amulet_Hyperconductor_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/InertOvercharger/Amulet_InertOvercharger.Amulet_InertOvercharger_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/InsulationDriver/Amulet_InsulationDriver.Amulet_InsulationDriver_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/KineticShieldExchanger/Amulet_KineticShieldExchanger.Amulet_KineticShieldExchanger_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/NavigatorsPendant/Amulet_NavigatorsPendant.Amulet_NavigatorsPendant_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/RangeFinder/Amulet_RangeFinder.Amulet_RangeFinder_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/RustedNavigatorsPendant/Amulet_RustedNavigatorsPendant.Amulet_RustedNavigatorsPendant_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/Samoflange/Amulet_Samoflange.Amulet_Samoflange_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/ToxicReleaseValve/Amulet_ToxicReleaseValve.Amulet_ToxicReleaseValve_C|
+summon /Game/World_Nerud/Items/Trinkets/Amulets/VoidIdol/Amulet_VoidIdol.Amulet_VoidIdol_C|
+summon /Game/World_Root/Items/Trinkets/Amulets/AbrasiveWhetstone/Amulet_AbrasiveWhetstone.Amulet_AbrasiveWhetstone_C|
+summon /Game/World_Root/Items/Trinkets/Amulets/AnkhOfPower/Amulet_AnkhOfPower.Amulet_AnkhOfPower_C|
+summon /Game/World_Root/Items/Trinkets/Amulets/BrokenPocketWatch/Amulet_BrokenPocketWatch.Amulet_BrokenPocketWatch_C|
+summon /Game/World_Root/Items/Trinkets/Amulets/DecayedMargin/Amulet_DecayedMargin.Amulet_DecayedMargin_C|
+summon /Game/World_Root/Items/Trinkets/Amulets/EscalationProtocol/Amulet_EscalationProtocol.Amulet_EscalationProtocol_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/BirthrightOfTheLost/Amulet_BirthrightOfTheLost.Amulet_BirthrightOfTheLost_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/BrewmastersCork/Amulet_BrewmastersCork.Amulet_BrewmastersCork_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/Cost_Of_Betrayal/Amulet_CostOfBetrayal.Amulet_CostOfBetrayal_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/DeathSoakedIdol/Amulet_DeathSoakedIdol.Amulet_DeathSoakedIdol_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/GiftOfEuphoria/Amulet_GiftOfEuphoria.Amulet_GiftOfEuphoria_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/GiftOfMelancholy/Amulet_GiftOfMelancholy.Amulet_GiftOfMelancholy_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/GiftOfTheUnbound/Amulet_GiftOfTheUnbound.Amulet_GiftOfTheUnbound_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/IndexOfTheScribe/Amulet_IndexOfTheScribe.Amulet_IndexOfTheScribe_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/LegacyProtocol/Amulet_LegacyProtocol.Amulet_LegacyProtocol_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/ParticipationMedal/Amulet_ParticipationMedal.Amulet_ParticipationMedal_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/SinisterTotem/Amulet_SinisterTotem.Amulet_SinisterTotem_C|
+summon /Game/World_DLC1/Items/Trinkets/Amulets/WhisperingMarble/Amulet_WhisperingMarble.Amulet_WhisperingMarble_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/EchoOfTheForest/Amulet_EchoOfTheForest.Amulet_EchoOfTheForest_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/CervineKeepsake/Amulet_CervineKeepsake.Amulet_CervineKeepsake_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/MagnifyingGlass/Amulet_MagnifyingGlass.Amulet_MagnifyingGlass_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/ZeroDivide/Amulet_ZeroDivide.Amulet_ZeroDivide_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/ReedOfTheVaunnt/Amulet_ReedOfTheVaunnt.Amulet_ReedOfTheVaunnt_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/SoulStone/Amulet_SoulStone.Amulet_SoulStone_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/WornDogTags/Amulet_WornDogTags.Amulet_WornDogTags_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/FragrantThorn/Amulet_FragrantThorn.Amulet_FragrantThorn_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/MoonStone/Amulet_MoonStone.Amulet_MoonStone_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/BeadsOfTheValorous/Amulet_BeadsOfTheValorous.Amulet_BeadsOfTheValorous_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/ProfaneSoulStone/Amulet_ProfaneSoulStone.Amulet_ProfaneSoulStone_C|
+summon /Game/World_DLC2/Items/Trinkets/Amulets/StoneshapersChisel/Amulet_StoneshapersChisel.Amulet_StoneshapersChisel_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/BrazenAlloy/Amulet_BrazenAlloy.Amulet_BrazenAlloy_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/CanineKeepsake/Amulet_CanineKeepsake.Amulet_CanineKeepsake_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/CessationBulbel/Amulet_CessationBulbel.Amulet_CessationBulbel_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/ChefMedal/Amulet_ChefMedal.Amulet_ChefMedal_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/Crisiscore/Amulet_Crisiscore.Amulet_Crisiscore_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/EchoChamber/Amulet_EchoChamber.Amulet_EchoChamber_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/ExhaustValve/Amulet_ExhaustValve.Amulet_ExhaustValve_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/HangmansNoose/Amulet_HangmansNoose.Amulet_HangmansNoose_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/InsipidTalon/Amulet_InsipidTalon.Amulet_InsipidTalon_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/OrnateAmulet/Amulet_OrnateAmulet.Amulet_OrnateAmulet_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/QuantumMemory/Amulet_QuantumMemory.Amulet_QuantumMemory_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/ReactionChain/Amulet_ReactionChain.Amulet_ReactionChain_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/RelayDevice/Amulet_RelayDevice.Amulet_RelayDevice_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/ShortCircuit/Amulet_ShortCircuit.Amulet_ShortCircuit_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/TimekeepersForfeit/Amulet_TimekeepersForfeit.Amulet_TimekeepersForfeit_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/VolatileCartridge/Amulet_VolatileCartridge.Amulet_VolatileCartridge_C|
+summon /Game/World_DLC3/Items/Trinkets/Amulets/ZeroHour/Amulet_ZeroHour.Amulet_ZeroHour_C|
+
+Características:
+AddTrait /Game/World_Base/Items/Traits/Archetype/AmmoReserves/Trait_AmmoReserves.Trait_AmmoReserves_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/FlashCaster/Trait_FlashCaster.Trait_FlashCaster_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Fortify/Trait_Fortify.Trait_Fortify_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Kinship/Trait_Kinship.Trait_Kinship_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Longshot/Trait_Longshot.Trait_Longshot_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Potency/Trait_Potency.Trait_Potency_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Regrowth/Trait_Regrowth.Trait_Regrowth_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/StrongBack/Trait_StrongBack.Trait_StrongBack_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Swiftness/Trait_Swiftness.Trait_Swiftness_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Triage/Trait_Triage.Trait_Triage_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Untouchable/Trait_Untouchable.Trait_Untouchable_C|
+AddTrait /Game/World_DLC1/Items/Traits/Affliction/Trait_Affliction.Trait_Affliction_C|
+AddTrait /Game/World_Base/Items/Traits/Archetype/Amplitude/Trait_Amplitude.Trait_Amplitude_C|
+AddTrait /Game/World_Base/Items/Traits/Core/ArcaneStrike/Trait_ArcaneStrike.Trait_ArcaneStrike_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Barkskin/Trait_Barkskin.Trait_Barkskin_C|
+AddTrait /Game/World_Base/Items/Traits/Core/BloodBond/Trait_BloodBond.Trait_BloodBond_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Bloodstream/Trait_Bloodstream.Trait_Bloodstream_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Endurance/Trait_Endurance.Trait_Endurance_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Expertise/Trait_Expertise.Trait_Expertise_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Fitness/Trait_Fitness.Trait_Fitness_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Footwork/Trait_Footwork.Trait_Footwork_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Glutton/Trait_Glutton.Trait_Glutton_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Handling/Trait_Handling.Trait_Handling_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Recovery/Trait_Recovery.Trait_Recovery_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Revivalist/Trait_Revivalist.Trait_Revivalist_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Rugged/Trait_Rugged.Trait_Rugged_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Scholar/Trait_Scholar.Trait_Scholar_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Shadeskin/Trait_Shadeskin.Trait_Shadeskin_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Siphoner/Trait_Siphoner.Trait_Siphoner_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Spirit/Trait_Spirit.Trait_Spirit_C|
+AddTrait /Game/World_Base/Items/Traits/Core/Vigor/Trait_Vigor.Trait_Vigor_C|
+AddTrait /Game/World_DLC1/Items/Traits/DarkPact/Trait_DarkPact.Trait_DarkPact_C|
+AddTrait /Game/World_DLC3/Items/Traits/Insight/Trait_Insight.Trait_Insight_C|
+AddTrait /Game/World_DLC3/Items/Traits/Perception/Trait_Perception.Trait_Perception_C|
+AddTrait /Game/World_DLC3/Items/Traits/Preservation/Trait_Preservation.Trait_Preservation_C|
+AddTrait /Game/World_DLC3/Items/Archetypes/Warden/Traits/Trait_Barrier.Trait_Barrier_C|
+
+Mods:
+summon /Game/World_Fae/Items/Materials/Miniboss/AlkahestPowder/Material_AlkahestPowder.Material_AlkahestPowder_C|
+summon /Game/World_Fae/Items/Materials/Miniboss/BoneSap/Material_BoneSap.Material_BoneSap_C|
+summon /Game/World_Fae/Items/Materials/Miniboss/ForlornFragment/Material_ForlornFragment.Material_ForlornFragment_C|
+summon /Game/World_Fae/Items/Materials/Miniboss/SacredHuntFeather/Material_SacredHuntFeather.Material_SacredHuntFeather_C|
+summon /Game/World_Fae/Items/Materials/Miniboss/TaintedIchor/Material_TaintedIchor.Material_TaintedIchor_C|
+summon /Game/World_Fae/Items/Materials/World/BloodySteelSplinter/Material_BloodySteelSplinter.Material_BloodySteelSplinter_C|
+summon /Game/World_Fae/Items/Materials/World/BrokenTimepiece/Material_BrokenTimepiece.Material_BrokenTimepiece_C|
+summon /Game/World_Jungle/Items/Materials/Miniboss/AgnosiaDriftwood/Material_AgnosiaDriftwood.Material_AgnosiaDriftwood_C|
+summon /Game/World_Jungle/Items/Materials/Miniboss/CordycepGland/Material_CordycepGland.Material_CordycepGland_C|
+summon /Game/World_Jungle/Items/Materials/Miniboss/SoulSliver/Material_SoulSliver.Material_SoulSliver_C|
+summon /Game/World_Jungle/Items/Materials/Miniboss/TwilightDactylus/Material_TwilightDactylus.Material_TwilightDactylus_C|
+summon /Game/World_Jungle/Items/Materials/World/FaithSeed/Material_FaithSeed.Material_FaithSeed_C|
+summon /Game/World_Jungle/Items/Materials/World/HeartOfTheFurnace/Material_HeartSeed.Material_HeartSeed_C|
+summon /Game/World_Jungle/Items/Materials/World/ScrollOfBinding/Material_ScrollOfBinding.Material_ScrollOfBinding_C|
+summon /Game/World_Nerud/Items/Materials/Miniboss/CrackedShell/Material_CrackedShell.Material_CrackedShell_C|
+summon /Game/World_Nerud/Items/Materials/Miniboss/MutatedGrowth/Material_MutatedGrowth.Material_MutatedGrowth_C|
+summon /Game/World_Nerud/Items/Materials/Miniboss/SeekerResidue/Material_SeekerResidue.Material_SeekerResidue_C|
+summon /Game/World_Nerud/Items/Materials/Miniboss/SentrysOldIris/Material_SentrysOldIris.Material_SentrysOldIris_C|
+summon /Game/World_Nerud/Items/Materials/World/EscalationCircuit/Material_EscalationCircuit.Material_EscalationCircuit_C|
+summon /Game/World_Nerud/Items/Materials/World/IonicCrystal/Material_IonicCrystal.Material_IonicCrystal_C|
+summon /Game/World_Nerud/Items/Materials/World/StasisCore/Material_StasisCore.Material_StasisCore_C|
+summon /Game/World_Root/Items/Materials/Miniboss/DreadCore/Material_DreadCore.Material_DreadCore_C|
+summon /Game/World_Root/Items/Materials/Miniboss/NecrocyteStrand/Material_NecrocyteStrand.Material_NecrocyteStrand_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/Miniboss/HexWreath/Material_HexWreath.Material_HexWreath_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/Miniboss/WretchedSkull/Material_WretchedSkull.Material_WretchedSkull_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/World/CrematedSoulAsh/Material_CrematedSoulAsh.Material_CrematedSoulAsh_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/World/OccultVessel/Material_OccultVessel.Material_OccultVessel_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/WorldBoss/AgonySpike/Material_AgonySpike.Material_AgonySpike_C|
+summon /Game/World_DLC1/Items/CraftingMaterial/WorldBoss/TormentorsPommel/Material_TormentorsPommel.Material_TormentorsPommel_C|
+summon /Game/World_DLC2/Items/CraftingMaterial/MiniBoss/PallidLodestone/Material_PallidLodestone.Material_PallidLodestone_C|
+summon /Game/World_DLC2/Items/CraftingMaterial/MiniBoss/ForgeEmber/Material_ForgeEmber.Material_ForgeEmber_C|
+summon /Game/World_DLC2/Items/CraftingMaterial/World/CeramicFlask/Material_CeramicFlask.Material_CeramicFlask_C|
+summon /Game/World_DLC3/Items/CraftingMaterial/MiniBoss/ReplicationPod/Material_ReplicationPod.Material_ReplicationPod_C|
+summon /Game/World_DLC3/Items/CraftingMaterial/MiniBoss/VoidlightCore/Material_VoidlightCore.Material_VoidlightCore_C|
+summon /Game/World_DLC3/Items/CraftingMaterial/World/IonRod/Material_IonRod.Material_IonRod_C|
+summon /Game/World_DLC3/Items/CraftingMaterial/WorldBoss/BlackMass/Material_BlackMass.Material_BlackMass_C|
+summon /Game/World_DLC3/Items/CraftingMaterial/WorldBoss/EternityChamber/Material_EternityChamber.Material_EternityChamber_C|
+
+
+Relíquias:
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/BloomingHeart/Relic_Consumable_BloomingHeart.Relic_Consumable_BloomingHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/ConstrainedHeart/Relic_Consumable_ConstrainedHeart.Relic_Consumable_ConstrainedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/CrystalHeart/Relic_Consumable_CrystalHeart.Relic_Consumable_CrystalHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/DecayedHeart/Relic_Consumable_DecayedHeart.Relic_Consumable_DecayedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/DivertingHeart/Relic_Consumable_DivertingHeart.Relic_Consumable_DivertingHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/EnlargedHeart/Relic_Consumable_EnlargedHeart.Relic_Consumable_EnlargedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/LifelessHeart/Relic_Consumable_LifelessHeart.Relic_Consumable_LifelessHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/PulsingHeart/Relic_Consumable_PulsingHeart.Relic_Consumable_PulsingHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/QuiltedHeart/Relic_Consumable_QuiltedHeart.Relic_Consumable_QuiltedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/ReprocessedHeart/Relic_Consumable_ReprocessedHeart.Relic_Consumable_ReprocessedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/ResonatingHeart/Relic_Consumable_ResonatingHeart.Relic_Consumable_ResonatingHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/RipenedHeart/Relic_Consumable_RipenedHeart.Relic_Consumable_RipenedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/RunedHeart/Relic_Consumable_RunedHeart.Relic_Consumable_RunedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/SalvagedHeart/Relic_Consumable_SalvagedHeart.Relic_Consumable_SalvagedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/ShieldedHeart/Relic_Consumable_ShieldedHeart.Relic_Consumable_ShieldedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/SiphonHeart/Relic_Consumable_SiphonHeart.Relic_Consumable_SiphonHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/TormentedHeart/Relic_Consumable_TormentedHeart.Relic_Consumable_TormentedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/TranquilHeart/Relic_Consumable_TranquilHeart.Relic_Consumable_TranquilHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/UnsulliedHeart/Relic_Consumable_UnsulliedHeart.Relic_Consumable_UnsulliedHeart_C|
+summon /Game/World_Base/Items/Armor/Base/RelicTesting/VoidHeart/Relic_Consumable_VoidHeart.Relic_Consumable_VoidHeart_C|
+summon /Game/World_DLC1/Items/Relics/BrokenHeart/Relic_Consumable_BrokenHeart.Relic_Consumable_BrokenHeart_C|
+summon /Game/World_DLC1/Items/Relics/PaperHeart/Relic_Consumable_PaperHeart.Relic_Consumable_PaperHeart_C|
+summon /Game/World_DLC2/Items/Relics/BloodlessHeart/Relic_Consumable_BloodlessHeart.Relic_Consumable_BloodlessHeart_C|
+summon /Game/World_DLC2/Items/Relics/ProfaneHeart/Relic_Consumable_ProfaneHeart.Relic_Consumable_ProfaneHeart_C|
+summon /Game/World_DLC3/Items/Relics/GossamerHeart/Relic_Consumable_GossamerHeart.Relic_Consumable_GossamerHeart_C|
+summon /Game/World_DLC3/Items/Relics/LatentHeart/Relic_Consumable_LatentHeart.Relic_Consumable_LatentHeart_C|
+
+Fragmentos de prisma:
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ArmorFlat.RelicFragment_ArmorFlat_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_CriticalDamage.RelicFragment_CriticalDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_EvadeDistance.RelicFragment_EvadeDistance_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_EvadeSpeed.RelicFragment_EvadeSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ExplosiveDamage.RelicFragment_ExplosiveDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_HealthFlat.RelicFragment_HealthFlat_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_HealthRegen.RelicFragment_HealthRegen_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_HeatGenReduction.RelicFragment_HeatGenReduction_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_IdealRange.RelicFragment_IdealRange_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ModCritChance.RelicFragment_ModCritChance_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ModGeneration.RelicFragment_ModGeneration_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_MovementSpeed.RelicFragment_MovementSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ProjectileSpeed.RelicFragment_ProjectileSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_RangedChargeSpeed.RelicFragment_RangedChargeSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ReloadSpeed.RelicFragment_ReloadSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_ShieldDuration.RelicFragment_ShieldDuration_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_SkillCritChance.RelicFragment_SkillCritChance_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_StaminaFlat.RelicFragment_StaminaFlat_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_StatusDamage.RelicFragment_StatusDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/_Core/Shared/RelicFragment_WeakspotDamage.RelicFragment_WeakspotDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Melee/Power/CritChance/RelicFragment_MeleeCritChance.RelicFragment_MeleeCritChance_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Melee/Power/RelicFragment_MeleeAttackSpeed.RelicFragment_MeleeAttackSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Melee/Power/RelicFragment_MeleeDamage.RelicFragment_MeleeDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_AmmoReserves.RelicFragment_AmmoReserves_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_CastSpeed.RelicFragment_CastSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_ConsumableDuration.RelicFragment_ConsumableDuration_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_ConsumableSpeed.RelicFragment_ConsumableSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_WeaponSpread.RelicFragment_WeaponSpread_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Discipline/RelicFragment_WeaponSwapSpeed.RelicFragment_WeaponSwapSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_ArmorEffectiveness.RelicFragment_ArmorEffectiveness_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_DamageReduction.RelicFragment_DamageReduction_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_GreyHealthRate.RelicFragment_GreyHealthRate_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_HealingEffectiveness.RelicFragment_HealingEffectiveness_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_Health.RelicFragment_Health_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_ModDuration.RelicFragment_ModDuration_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_ReviveSpeed.RelicFragment_ReviveSpeed_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_ShieldEffectiveness.RelicFragment_ShieldEffectiveness_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_SkillCooldown.RelicFragment_SkillCooldown_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_SkillDuration.RelicFragment_SkillDuration_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Intellect/RelicFragment_Stamina.RelicFragment_Stamina_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Power/CritChance/RelicFragment_RangedCritChance.RelicFragment_RangedCritChance_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Power/RelicFragment_RangedDamage.RelicFragment_RangedDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Power/RelicFragment_RangedFireRate.RelicFragment_RangedFireRate_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Power/RelicFragment_ModDamage.RelicFragment_ModDamage_C 1 1 31|
+summon /Game/World_Base/Items/Gems/Ranged/Power/RelicFragment_SkillDamage.RelicFragment_SkillDamage_C 1 1 31|
+
+Armaduras:
+summon /Game/World_Base/Items/Armor/Archetype/Alchemist/Armor_Body_Alchemist.Armor_Body_Alchemist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Alchemist/Armor_Gloves_Alchemist.Armor_Gloves_Alchemist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Alchemist/Armor_Head_Alchemist.Armor_Head_Alchemist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Alchemist/Armor_Legs_Alchemist.Armor_Legs_Alchemist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Arcanist/Armor_Body_Archon.Armor_Body_Archon_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Arcanist/Armor_Gloves_Archon.Armor_Gloves_Archon_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Arcanist/Armor_Head_Archon.Armor_Head_Archon_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Arcanist/Armor_Legs_Archon.Armor_Legs_Archon_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Engineer/Armor_Body_Engineer.Armor_Body_Engineer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Engineer/Armor_Gloves_Engineer.Armor_Gloves_Engineer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Engineer/Armor_Head_Engineer.Armor_Head_Engineer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Engineer/Armor_Legs_Engineer.Armor_Legs_Engineer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Explorer/Armor_Body_Explorer.Armor_Body_Explorer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Explorer/Armor_Gloves_Explorer.Armor_Gloves_Explorer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Explorer/Armor_Head_Explorer.Armor_Head_Explorer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Explorer/Armor_Legs_Explorer.Armor_Legs_Explorer_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Gunslinger/Armor_Body_Gunslinger.Armor_Body_Gunslinger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Gunslinger/Armor_Gloves_Gunslinger.Armor_Gloves_Gunslinger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Gunslinger/Armor_Head_Gunslinger.Armor_Head_Gunslinger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Gunslinger/Armor_Legs_Gunslinger.Armor_Legs_Gunslinger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Invader/Armor_Body_Invader.Armor_Body_Invader_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Invader/Armor_Gloves_Invader.Armor_Gloves_Invader_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Invader/Armor_Head_Invader.Armor_Head_Invader_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Invader/Armor_Legs_Invader.Armor_Legs_Invader_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Summoner/Armor_Body_Summoner.Armor_Body_Summoner_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Summoner/Armor_Gloves_Summoner.Armor_Gloves_Summoner_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Summoner/Armor_Head_Summoner.Armor_Head_Summoner_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype/Summoner/Armor_Legs_Summoner.Armor_Legs_Summoner_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Challenger/Armor_Body_Challenger.Armor_Body_Challenger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Challenger/Armor_Gloves_Challenger.Armor_Gloves_Challenger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Challenger/Armor_Head_Challenger.Armor_Head_Challenger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Challenger/Armor_Legs_Challenger.Armor_Legs_Challenger_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Handler/Armor_Body_Handler.Armor_Body_Handler_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Handler/Armor_Gloves_Handler.Armor_Gloves_Handler_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Handler/Armor_Head_Handler.Armor_Head_Handler_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Handler/Armor_Legs_Handler.Armor_Legs_Handler_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Hunter/Armor_Body_Hunter.Armor_Body_Hunter_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Hunter/Armor_Gloves_Hunter.Armor_Gloves_Hunter_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Hunter/Armor_Head_Hunter.Armor_Head_Hunter_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Hunter/Armor_Legs_Hunter.Armor_Legs_Hunter_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Medic/Armor_Body_Medic.Armor_Body_Medic_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Medic/Armor_Gloves_Medic.Armor_Gloves_Medic_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Medic/Armor_Head_Medic.Armor_Head_Medic_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Archetype_Starting/Medic/Armor_Legs_Medic.Armor_Legs_Medic_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Base/Armor_Body_Base.Armor_Body_Base_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Base/Armor_Gloves_Base.Armor_Gloves_Base_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Base/Armor_Head_Base.Armor_Head_Base_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Base/Armor_Legs_Base.Armor_Legs_Base_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto1/Armor_Body_Leto1.Armor_Body_Leto1_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto1/Armor_Gloves_Leto1.Armor_Gloves_Leto1_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto1/Armor_Head_Leto1.Armor_Head_Leto1_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto1/Armor_Legs_Leto1.Armor_Legs_Leto1_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto2/Armor_Body_Leto2.Armor_Body_Leto2_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto2/Armor_Gloves_Leto2.Armor_Gloves_Leto2_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto2/Armor_Head_Leto2.Armor_Head_Leto2_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Leto2/Armor_Legs_Leto2.Armor_Legs_Leto2_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Misc/Armor_Head_FieldCap.Armor_Head_FieldCap_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Misc/Armor_Head_RedPrince.Armor_Head_RedPrince_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Bandit/Armor_Body_Bandit.Armor_Body_Bandit_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Bandit/Armor_Gloves_Bandit.Armor_Gloves_Bandit_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Bandit/Armor_Head_Bandit.Armor_Head_Bandit_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Bandit/Armor_Legs_Bandit.Armor_Legs_Bandit_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Cultist/Armor_Body_Cultist.Armor_Body_Cultist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Cultist/Armor_Gloves_Cultist.Armor_Gloves_Cultist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Cultist/Armor_Head_Cultist.Armor_Head_Cultist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Cultist/Armor_Legs_Cultist.Armor_Legs_Cultist_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Elder/Armor_Body_Elder.Armor_Body_Elder_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Elder/Armor_Gloves_Elder.Armor_Gloves_Elder_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Elder/Armor_Head_Elder.Armor_Head_Elder_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Elder/Armor_Legs_Elder.Armor_Legs_Elder_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Radiant/Armor_Body_Radiant.Armor_Body_Radiant_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Radiant/Armor_Gloves_Radiant.Armor_Gloves_Radiant_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Radiant/Armor_Head_Radiant.Armor_Head_Radiant_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Radiant/Armor_Legs_Radiant.Armor_Legs_Radiant_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Void/Armor_Body_Void.Armor_Body_Void_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Void/Armor_Gloves_Void.Armor_Gloves_Void_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Void/Armor_Head_Void.Armor_Head_Void_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Remnant1/Void/Armor_Legs_Void.Armor_Legs_Void_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Survivor/Armor_Body_Survivor.Armor_Body_Survivor_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Survivor/Armor_Gloves_Survivor.Armor_Gloves_Survivor_C 1 1 500|
+summon /Game/World_Base/Items/Armor/Survivor/Armor_Legs_Survivor.Armor_Legs_Survivor_C 1 1 500|
+summon /Game/World_Fae/Items/Armor/FaeRoyal/Armor_Body_FaeRoyalGuard.Armor_Body_FaeRoyalGuard_C 1 1 500|
+summon /Game/World_Fae/Items/Armor/FaeRoyal/Armor_Gloves_FaeRoyalGuard.Armor_Gloves_FaeRoyalGuard_C 1 1 500|
+summon /Game/World_Fae/Items/Armor/FaeRoyal/Armor_Head_FaeRoyalGuard.Armor_Head_FaeRoyalGuard_C 1 1 500|
+summon /Game/World_Fae/Items/Armor/FaeRoyal/Armor_Legs_FaeRoyalGuard.Armor_Legs_FaeRoyalGuard_C 1 1 500|
+summon /Game/World_Jungle/Items/Armor/Armor_Head_LodestoneCrown.Armor_Head_LodestoneCrown_C 1 1 500|
+summon /Game/World_Jungle/Items/Armor/RedWidow/Armor_Body_RedWidow.Armor_Body_RedWidow_C 1 1 500|
+summon /Game/World_Jungle/Items/Armor/RedWidow/Armor_Gloves_RedWidow.Armor_Gloves_RedWidow_C 1 1 500|
+summon /Game/World_Jungle/Items/Armor/RedWidow/Armor_Head_RedWidow.Armor_Head_RedWidow_C 1 1 500|
+summon /Game/World_Jungle/Items/Armor/RedWidow/Armor_Legs_RedWidow.Armor_Legs_RedWidow_C 1 1 500|
+summon /Game/World_Nerud/Items/Armor/Nerud_Pilot/Armor_Head_PilotsHelm.Armor_Head_PilotsHelm_C 1 1 500|
+summon /Game/World_Nerud/Items/Armor/SpaceWorker/Armor_Body_SpaceWorker.Armor_Body_SpaceWorker_C 1 1 500|
+summon /Game/World_Nerud/Items/Armor/SpaceWorker/Armor_Gloves_SpaceWorker.Armor_Gloves_SpaceWorker_C 1 1 500|
+summon /Game/World_Nerud/Items/Armor/SpaceWorker/Armor_Head_SpaceWorker.Armor_Head_SpaceWorker_C 1 1 500|
+summon /Game/World_Nerud/Items/Armor/SpaceWorker/Armor_Legs_SpaceWorker.Armor_Legs_SpaceWorker_C 1 1 500|
+summon /Game/World_DLC1/Items/Armor/RedPrinceArmor/Armor_Body_CrimsonGuard.Armor_Body_CrimsonGuard_C 1 1 500|
+summon /Game/World_DLC1/Items/Armor/RedPrinceArmor/Armor_Gloves_CrimsonGuard.Armor_Gloves_CrimsonGuard_C 1 1 500|
+summon /Game/World_DLC1/Items/Armor/RedPrinceArmor/Armor_Head_CrimsonGuard.Armor_Head_CrimsonGuard_C 1 1 500|
+summon /Game/World_DLC1/Items/Armor/RedPrinceArmor/Armor_Legs_CrimsonGuard.Armor_Legs_CrimsonGuard_C 1 1 500|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Armor/Armor_Head_Ritualist.Armor_Head_Ritualist_C 1 1 500|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Armor/Armor_Body_Ritualist.Armor_Body_Ritualist_C 1 1 500|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Armor/Armor_Gloves_Ritualist.Armor_Gloves_Ritualist_C 1 1 500|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Armor/Armor_Legs_Ritualist.Armor_Legs_Ritualist_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/BloodlessCrown/Armor_Head_BloodlessCrown.Armor_Head_BloodlessCrown_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/MudtoothsHat/Armor_Head_MudtoothsHat.Armor_Head_MudtoothsHat_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/TrueCrimsonCrown/Armor_Head_TrueCrimsonCrown.Armor_Head_TrueCrimsonCrown_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/TopHat/Armor_Head_TopHat.Armor_Head_TopHat_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/MilitaryUniform/Armor_Head_Army.Armor_Head_Army_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/MilitaryUniform/Armor_Legs_Army.Armor_Legs_Army_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/MilitaryUniform/Armor_Gloves_Army.Armor_Gloves_Army_C 1 1 500|
+summon /Game/World_DLC2/Items/Armor/MilitaryUniform/Armor_Body_Army.Armor_Body_Army_C 1 1 500|
+summon /Game/World_DLC3/Items/Armor/WeldingGoggles/Armor_Head_WeldingGoggles.Armor_Head_WeldingGoggles_C 1 1 500|
+summon /Game/World_DLC3/Items/Armor/NErudWarrior/Armor_Head_NErudWarrior.Armor_Head_NErudWarrior_C 1 1 500|
+summon /Game/World_DLC3/Items/Armor/NErudWarrior/Armor_Gloves_NErudWarrior.Armor_Gloves_NErudWarrior_C 1 1 500|
+summon /Game/World_DLC3/Items/Armor/NErudWarrior/Armor_Body_NErudWarrior.Armor_Body_NErudWarrior_C 1 1 500|
+summon /Game/World_DLC3/Items/Armor/NErudWarrior/Armor_Legs_NErudWarrior.Armor_Legs_NErudWarrior_C 1 1 500|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Armor/Armor_Body_Warden.Armor_Body_Warden_C 1 1 500|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Armor/Armor_Legs_Warden.Armor_Legs_Warden_C 1 1 500|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Armor/Armor_Head_Warden.Armor_Head_Warden_C 1 1 500|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Armor/Armor_Gloves_Warden.Armor_Gloves_Warden_C 1 1 500|
+
+Arquétipos:
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Alchemist.Material_Engram_Alchemist_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Archon.Material_Engram_Archon_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Challenger.Material_Engram_Challenger_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Engineer.Material_Engram_Engineer_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Explorer.Material_Engram_Explorer_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Handler.Material_Engram_Handler_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Hunter.Material_Engram_Hunter_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Invader.Material_Engram_Invader_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Medic.Material_Engram_Medic_C|
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Summoner.Material_Engram_Summoner_C|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Engram/Material_Engram_Ritualist.Material_Engram_Ritualist_C|
+summon /Game/World_DLC2/Items/Archetypes/Invoker/Engram/Material_Engram_Invoker.Material_Engram_Invoker_C|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Material_Engram_Warden.Material_Engram_Warden_C|
+
+summon /Game/World_Base/Items/Materials/Engrams/Material_Engram_Gunslinger.Material_Engram_Gunslinger_C|

@@ -1,0 +1,14 @@
+﻿summon /Game/World_Base/Items/Archetypes/Alchemist/Engram_Alchemist.Engram_Alchemist_C|
+summon /Game/World_Base/Items/Archetypes/Archon/Engram_Archon.Engram_Archon_C|
+summon /Game/World_Base/Items/Archetypes/Challenger/Engram_Challenger.Engram_Challenger_C|
+summon /Game/World_Base/Items/Archetypes/Engineer/Engram_Engineer.Engram_Engineer_C|
+summon /Game/World_Base/Items/Archetypes/Explorer/Engram_Explorer.Engram_Explorer_C|
+summon /Game/World_Base/Items/Archetypes/Gunslinger/Engram_Gunslinger.Engram_Gunslinger_C|
+summon /Game/World_Base/Items/Archetypes/Handler/Engram_Handler.Engram_Handler_C|
+summon /Game/World_Base/Items/Archetypes/Hunter/Engram_Hunter.Engram_Hunter_C|
+summon /Game/World_Base/Items/Archetypes/Invader/Engram_Invader.Engram_Invader_C|
+summon /Game/World_Base/Items/Archetypes/Medic/Engram_Medic.Engram_Medic_C|
+summon /Game/World_Base/Items/Archetypes/Summoner/Engram_Summoner.Engram_Summoner_C|
+summon /Game/World_DLC1/Items/Archetypes/Ritualist/Engram/Engram_Ritualist.Engram_Ritualist_C|
+summon /Game/World_DLC2/Items/Archetypes/Invoker/Engram/Engram_Invoker.Engram_Invoker_C|
+summon /Game/World_DLC3/Items/Archetypes/Warden/Engram_Warden.Engram_Warden_C|
