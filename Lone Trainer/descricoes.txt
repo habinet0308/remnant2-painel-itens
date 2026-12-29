@@ -1,0 +1,353 @@
+Ring_AcidStone|+15% de dano de ácido e +20% de resistência a ácido.
+Ring_AkariWarBand|Esquiva perfeita dá +10% de chance crítica e +10% de dano crítico por 15s.
+Ring_AlchemyStone|+6% de roubo de vida enquanto você sofre um efeito negativo ou praga.
+Ring_AlumniRing|+10% de dano elemental.
+Ring_AmberMoonstone|Com menos de 35% da vida, você recebe 25% menos dano e fica imune a efeitos negativos temporários.
+Ring_AnastasijasInspiration|Ao receber cura, ganha CELERIDADE por 10s.
+Ring_ArchersCrest|+20% de velocidade dos projéteis e -25% no tempo de carregar tiros (arcos e armas de carga).
+Ring_AssassinsSeal|Inimigos percebem você a uma distância 25% menor. +10% de dano em inimigos que não estão mirando em você.
+Ring_ATaeriiBooster|Armas pesadas (torreta do Engenheiro) ganham +10% de dano e +10% de chance crítica, carregadas ou montadas.
+Ring_AtonementFold|Causa SANGRAMENTO em você mesmo (0,275 a 0,55 de dano por segundo), mas dá +5% de chance crítica.
+Ring_BandBand|Reviver e ser revivido fica 35% mais rápido. +100% de vida e de movimento quando caído.
+Ring_BandOfAccord|Munição coletada aumenta 50% por aliado que também usa este anel e é dividida com o grupo.
+Ring_BandOfTheFanatic|+30% de dano dos efeitos negativos que você aplica, mas eles duram 50% menos.
+Ring_BerserkersCrest|+10% de velocidade corpo a corpo e -30% de gasto de vigor nos golpes.
+Ring_BisectedRing|Vigor infinito, mas você recebe 15% mais dano.
+Ring_BitterMemento|Mantém sempre 1% da vida máxima como vida cinza. Usar uma habilidade transforma 33,5% da vida máxima em vida cinza. Não mata.
+Ring_BlackCatBand|Evita a morte: em vez de morrer, você fica com 1 de vida e +25% de movimento por 10s. Só a cada 2 min.
+Ring_BlackPawnStamp|-10% no tempo de espera das habilidades.
+Ring_BlackSpinel|Aplicar um efeito negativo regenera 2% da vida máxima por segundo por 3s. Aplicar de novo soma 1,5s, até 15s.
+Ring_BlackoutRing|+3% de velocidade de recarga para cada 20% do pente que estiver faltando.
+Ring_BlastingCapRing|+15% de dano explosivo.
+Ring_BlessedRing|Receber o benefício de uma relíquia dá 2 cargas de BALUARTE por 30s.
+Ring_BloodJewel|Golpes corpo a corpo carregados causam SANGRAMENTO: 620 de dano em 20s.
+Ring_BloodTingedRing|Regenera 2 de vida por segundo perto (25m) de alguém SANGRANDO.
+Ring_BloodlessKingsVow|4% do dano à distância vira roubo de vida.
+Ring_BoosterRing|+25 em todas as resistências.
+Ring_BraidedThorns|+10% de chance crítica.
+Ring_BrawlersPride|+15% de velocidade de ataque e +5% de chance crítica no corpo a corpo.
+Ring_BreachAccelerator|+5% de movimento e de dano físico. Dobra com CELERIDADE ativa.
+Ring_BridgeWardensCrest|Esquiva perfeita dá +20% de dano corpo a corpo por 10s. Se for a esquiva desajeitada (peso máximo), também reduz em 10% o dano recebido.
+Ring_BrightSteelRing|Melhora a sua categoria de peso na esquiva em 1 nível: permite armadura mais pesada sem perder agilidade.
+Ring_BurdenOfTheAudacious|Fardo: -50% em toda cura. Em troca, esquiva perfeita cura 25% da vida máxima.
+Ring_BurdenOfTheDeparted|Fardo: -33% de cargas de relíquia. Em troca, +10% em todo o dano.
+Ring_BurdenOfTheDestroyer|Fardo: -35% de alcance das armas de fogo. Em troca, +15% em todo o dano.
+Ring_BurdenOfTheDivine|Fardo: -15% de dano causado. Em troca, 30% da sua própria cura vai também para os aliados.
+Ring_BurdenOfTheExcavator|Fardo: explosões não causam crítico. Em troca, +35% de dano explosivo.
+Ring_BurdenOfTheFollower|Fardo: -15% de cadência de tiro. Em troca, +30% de geração de energia de mod.
+Ring_BurdenOfTheGambler|Fardo: desativa pontos fracos. Em troca, +10% de chance crítica e +15% de dano crítico.
+Ring_BurdenOfTheMariner|Fardo: +15% no tempo de espera das habilidades. Em troca, +15% de energia de mod para cada habilidade em espera.
+Ring_BurdenOfTheMason|Fardo: limite de peso da esquiva cai 25. Em troca, ganha dano corpo a corpo igual a 35% da sua redução de dano.
+Ring_BurdenOfTheMesmer|Fardo: -20% de vida máxima. Em troca, +1% em todo o dano para cada 5% de redução de dano que você tem.
+Ring_BurdenOfTheProtector|Fardo: escudos recebidos duram 50% menos. Em troca, +15% de valor de escudo.
+Ring_BurdenOfTheRebel|Fardo: usar relíquia fica 25% mais lento. Em troca, -15% no tempo de espera das habilidades.
+Ring_BurdenOfTheSciolist|Fardo: -20% de munição reserva. Em troca, +15% de dano de mod e de habilidade.
+Ring_BurdenOfTheStargazer|Fardo: usar habilidade custa 15% da vida. Em troca, -15% no tempo de espera das habilidades.
+Ring_BurdenOfTheWarlock|Fardo: ativar um mod transforma 15% da vida em vida cinza (não mata). Em troca, mods precisam de 15% menos energia.
+Ring_BypassPrimer|Esquiva perfeita recarrega a arma de fogo que você está segurando.
+Ring_CaptainsInsignia|Reviver e usar relíquia fica 25% mais rápido por aliado caído ou morto, até 2 vezes.
+Ring_CatalogersJewel|Gera 10 de energia de mod por segundo, sozinho.
+Ring_CelerityStone|Usar consumíveis e relíquias fica 25% mais rápido.
+Ring_ClearHalo|Depois de 10s sem levar dano, cria um escudo de 10% da vida máxima em 2s.
+Ring_ClosedLoop|Tiro carregado dá escudo de 5% da vida máxima por 10s, acumulando até 25%. Zera após 10s parado.
+Ring_CombatShieldGenerator|Em combate, agachar ou deslizar cria uma barreira fixa (3m x 1,5m, 700 de vida) que bloqueia projéteis por 10s. Volta 10s depois de acabar.
+Ring_CompulsionLoop|Matar um inimigo dá +5% de cadência de tiro e de velocidade corpo a corpo por 10s, até 3 vezes.
+Ring_ConjurersCircle|Ao invocar, cria um círculo de 5m por 10s: aliados dentro resistem mais a atordoamento (1 nível) e regeneram 5 de vida cinza por segundo. Volta 10s depois de acabar.
+Ring_ConservationSeal|Para cada 10% de vida faltando (até 50%), 10% de chance de não gastar a relíquia e +5% de efeito no próximo uso.
+Ring_ConstantVariableRing|Até +20% de dano à distância conforme o aquecimento da arma.
+Ring_CrimsonDreamstone|Críticos aumentam o dano de habilidade em 2% por 5s, até 10 vezes.
+Ring_CustodiansBastion|+1 de armadura para cada 2% de escudo ativo, até 100.
+Ring_DarkSeaArmadaCrest|Usar relíquia dá +15% de dano elemental por 15s.
+Ring_DeadKingsMemento|+15 de vida.
+Ring_DeceiversBand|Deslizar dá +15% de velocidade de esquiva e +10% de movimento por 12s.
+Ring_DeepPocketRing|+35% de munição reserva.
+Ring_DefensiveActionLoop|Você recebe 10% menos dano enquanto recarrega e por 3s depois.
+Ring_DemolitionCoil|Golpes carregados desarmado explodem ao acertar: +30% de dano explosivo em 1,5m.
+Ring_DenseSiliconRing|200% da vida que você regenera vira energia de mod.
+Ring_DetonatingCord|Usar relíquia dá +10% de dano explosivo por 15s e solta uma explosão de 3m com 120 de dano.
+Ring_DevouringLoop|Críticos têm 1% de chance de zerar a espera das habilidades (no máximo a cada 10s). Você recebe 10% mais dano.
+Ring_DigestedHogLure|Recarregar dá +15% de dano de mod por 7s.
+Ring_DisasterConverter|Com menos de 25% de vida, ganha por 10s um escudo igual a 50% da sua vida cinza. Máximo de 50% de escudo.
+Ring_DowngradedRing|Você recebe 7,5% menos dano por efeito negativo ou praga diferente que estiver sofrendo, até 2 vezes.
+Ring_DrakestonePearl|O vigor continua regenerando durante golpes corpo a corpo, a 20% do ritmo normal.
+Ring_DranMemento|+20 de vigor máximo e -5 de peso.
+Ring_DranScavengerSigil|Pegar sucata, ferro ou munição regenera 50% da vida máxima e dá +8% em todo o dano por 30s.
+Ring_DreadFont|Regenera a vida cinza mais rápido: +2 por segundo.
+Ring_DriedClayRing|Dá 1 carga de BALUARTE. Metade (50%) da redução de dano vinda do BALUARTE também vira dano extra.
+Ring_DrzyrSniperSigil|O dano mínimo no alcance máximo sobe de 20% para 40%. Bom para atirar de longe.
+Ring_DyingEmber|6% do dano corpo a corpo vira roubo de vida.
+Ring_ElevatedRing|Limite de peso da esquiva +10 e peso -10.
+Ring_EmpoweringLoop|+15% de dano à distância, mas as armas carregam 10% mais devagar e atiram 10% mais devagar.
+Ring_EncryptedLoop|Usar um mod regenera 20% da vida máxima em 10s. Acumula até 30s.
+Ring_EndairasEndlessLoop|Depois de correr por 1s, regenera 2 de vida por segundo até parar de correr.
+Ring_ExcessCoil|Usar uma habilidade dá um escudo de 25% da vida máxima por 15s. Não acumula.
+Ring_FaeBruiserRing|Causar dano corpo a corpo dá 2 cargas de BALUARTE por 15s.
+Ring_FaeHunterRing|+35% de alcance das armas de fogo.
+Ring_FaeProtectorSignet|+10 de vida, +10 de vigor e -5 de peso.
+Ring_FaeShamanRing|Regenera 0,35 de vida por segundo e usar relíquia fica 25% mais rápido.
+Ring_FaeWarriorRing|+15% de dano corpo a corpo.
+Ring_FaelinsSigil|Dano corpo a corpo gera 15% mais energia de mod.
+Ring_FaerinsSigil|Críticos e acertos em ponto fraco geram 12,5% mais energia de mod.
+Ring_FeastmastersSignet|Permite mais 1 poção (preparado) ativa ao mesmo tempo.
+Ring_FeatheryBinding|+15% de velocidade dos projéteis e -10% no tempo de carregar tiros. Dobra com CELERIDADE ativa.
+Ring_FeedbackLoop|Esquiva perfeita solta uma explosão de 3m com 55 a 155 de dano de choque e aplica SOBRECARGA (55 a 155 de dano de choque a cada 5s).
+Ring_FeedingTube|Em combate, usa sozinho o item do primeiro atalho rápido a cada 30s. Consumíveis e relíquias ficam 10% mais rápidos. Não vale para preparados, granadas e alguns itens únicos.
+Ring_FireStone|+15% de dano de fogo e +20 de resistência a fogo.
+Ring_FloodlitDiamond|+12% de dano em ponto fraco. Dobra contra alvos EXPOSTOS.
+Ring_FlyweightsSting|Mais dano corpo a corpo com armadura leve (peso abaixo de 50): quanto mais leve, maior, até 25% com peso 0.
+Ring_FocusedJewel|Mirar reduz a dispersão dos tiros aos poucos, até 70% em 4s.
+Ring_ForceMultiplier|Segurar a carga da arma além do ponto perfeito multiplica o dano em 1,05x a cada 0,5s, até 1,3x.
+Ring_FrivolousBand|+10% de velocidade de esquiva. Esquiva perfeita dá +10% de cadência de tiro e +10% de velocidade corpo a corpo por 7s.
+Ring_GalvanizedResupplyBand|+100% de munição ao coletar.
+Ring_GameMastersPride|-50% em toda cura. Dano recebido e cura são divididos igualmente entre os aliados que usam este anel.
+Ring_GeneratingBand|Regenera 3% da vida máxima por segundo enquanto você tem escudo.
+Ring_GroundingStone|+15% de dano de choque e +20 de resistência a choque.
+Ring_GuardiansRing|1 carga de BALUARTE perto (15m) de um inimigo. Sobe para 2 por 15s após levar dano corpo a corpo.
+Ring_GulSignet|Você recebe 10% menos dano. O bônus cai 2,5% por categoria de peso acima de LEVE, até 3 vezes.
+Ring_GunslingersRing|Trocar de arma fica 30% mais rápido e recarregar, 10%.
+Ring_HardcoreMetalBand|Levar dano dá 1 carga de BALUARTE por 10s, até 3.
+Ring_HardenedCoil|Você recebe 3% menos dano para cada 10% de vida faltando, até 15%.
+Ring_HaymakersRing|+0,2% de dano corpo a corpo para cada 1 ponto de peso da armadura. Bom com armadura pesada.
+Ring_HeartOfTheWolf|+25 de vigor máximo e +10% de movimento.
+Ring_HexWard|Imunidade a MALDIÇÃO.
+Ring_ImpactAugment|Levar um golpe que tire mais de 15% da vida máxima dá +3% em todo o dano por 10s, até 5 vezes.
+Ring_InfinityPocket|Recarregar com o pente vazio repõe 10% da munição máxima da arma guardada. Se ela estiver cheia, repõe a da arma em uso.
+Ring_JewelOfTheBeholden|Usar relíquia dá +15% de dano de mod por 15s.
+Ring_KineticCycleStone|Usar mods e habilidades fica 20% mais rápido.
+Ring_KolketEyelet|Dá 1 carga de BALUARTE. Regenera 0,3 de vida por segundo para cada carga de BALUARTE.
+Ring_LeakingGemstone|20% da geração de energia de mod continua mesmo com um mod ativo.
+Ring_LightHouseKeepersRing|Gera 4 de energia de mod por segundo para cada um com efeito negativo a até 15m, até 5 vezes.
+Ring_LithicSignet|Você recebe 7% menos dano.
+Ring_LodestoneRing|+5% de dano em inimigos iluminados.
+Ring_LowYieldRecoveryRing|Matar um inimigo regenera 6% da vida máxima em 6s. Cada morte soma 6s, até 30s.
+Ring_MarkOfTheDestroyer|Esquiva perfeita solta uma explosão de 3m com 110 a 310 de dano explosivo.
+Ring_MatriarchsRing|Esquiva perfeita zera (-100%) o gasto de vigor dos golpes carregados por 7s.
+Ring_MechanicsCog|Carregando a arma pesada do Engenheiro, +15% de movimento e 1 carga de BALUARTE.
+Ring_MetalDriver|Matar dá +10% de velocidade de recarga por 15s, até 3 vezes.
+Ring_MeteoriteShardRing|+50% de dano desarmado, mas +50 de peso.
+Ring_Microcompressor|Armas que esquentam geram 30% menos calor por tiro e esfriam 30% mais rápido.
+Ring_MomentumDriver|Depois de correr por 1,5s, +15% de movimento e mais resistência a atordoamento (1 nível).
+Ring_MortalCoil|+1% em todo o dano para cada 2% de roubo de vida que você tem, até 20%.
+Ring_NanoFiberStrand|+10% de valor de escudo.
+Ring_NightmareSigil|Esquiva perfeita dá +5% de roubo de vida por 10s.
+Ring_OfferingStone|Dano à distância dá +1% em todo o dano por 1s, até 15 vezes. Matar estende para 10s.
+Ring_OutcastRing|Recarregar dá +5% de velocidade de recarga por 10s, até 5 vezes.
+Ring_PainlessObsidian|Com vida cinza, ganha CELERIDADE e 1 carga de BALUARTE.
+Ring_PanMageSigil|+5% de dano para cada efeito negativo no alvo.
+Ring_PanWarBand|Para cada aliado com este anel: +3% de movimento e de recarga, e +2% de cadência de tiro.
+Ring_PointFocusRing|-30% de dispersão e de recuo das armas.
+Ring_PowerComplex|+1% em todo o dano por segundo, até 15%. Esquivar volta para 0%.
+Ring_PowerSaver|Com a vida cheia, 35% de chance de não gastar a carga da relíquia.
+Ring_ProbabilityCord|+20% de dano crítico.
+Ring_PropulsionLoop|Matar dá +5% de movimento e +10% de velocidade de uso de consumíveis por 10s, até 3 vezes.
+Ring_ProvisionerRing|A arma guardada recarrega sozinha com o tempo.
+Ring_RallyBand|Golpes corpo a corpo recuperam vida cinza: até 10% da vida máxima por golpe.
+Ring_RavagersBargain|+5% em todo o dano e na chance crítica enquanto você está SANGRANDO.
+Ring_ReapingStone|Quando um efeito elemental sai de você, ganha por 10s imunidade a efeitos elementais e 5% de roubo de vida.
+Ring_RedRingOfDeath|Duplica o último efeito negativo de dano aplicado no alvo. -10% de dano dos seus efeitos negativos.
+Ring_ReroutingCable|A cada 20 de vigor gasto, escudo de 5% da vida máxima por 5s, até 50%. Zera após 5s parado.
+Ring_ReserveBoostingGem|Regenera 0,5 de vida por segundo. Abaixo de 50% de vida, após 1s, sobe para 2,5 por segundo até voltar a 50%.
+Ring_RestrictionCord|Você recebe 15% menos dano, mas não cura acima de 50% da vida máxima.
+Ring_RingOfAshes|A arma guardada gera 15 de energia de mod por segundo.
+Ring_RingOfBones|Usar relíquia dá +10% em todo o dano por 15s.
+Ring_RingOfCrisis|Com menos de 25% de vida, ganha um escudo de 25% da vida máxima por 10s.
+Ring_RingOfDeflection|50% de chance de o dano direto virar só vida cinza.
+Ring_RingOfDiversion|Aumenta o tempo de invulnerabilidade ao esquivar e deslizar.
+Ring_RingOfFlawedBeauty|+25% de dano à distância em ponto fraco, mas -15% de dano à distância fora dele.
+Ring_RingOfGrace|Levar dano de inimigo regenera 15% da vida máxima em 10s.
+Ring_RingOfInfiniteDamage|+8 de cadência de tiro.
+Ring_RingOfOmens|Esquivar não gasta vigor: transforma 15% da vida máxima em vida cinza.
+Ring_RingOfOrdnance|A tecnologia de N'Erud (torreta e drone) regenera aos poucos mesmo em uso (75% do normal). Guardada, regenera em dobro.
+Ring_RingOfRestocking|Recarregar até 5s depois de matar com crítico ou ponto fraco fica 20% mais rápido.
+Ring_RingOfRetribution|Levar dano dá +15% de recarga e de todo o dano por 15s.
+Ring_RingOfSpirits|+3% de geração de energia de mod por consumível ativo, até 5 vezes.
+Ring_RingOfTheAdmiral|+15% de dano causado, mas você recebe 200% mais dano.
+Ring_RingOfTheCastaway|Consumíveis duram 50% mais.
+Ring_RingOfTheForestSpirit|+15% de cura das relíquias.
+Ring_RingOfTheRobust|+10 de vida máxima e +20 de armadura.
+Ring_RingOfTheVain|+35% de movimento enquanto mira, mas -35% de tempo de invulnerabilidade na esquiva e no deslize.
+Ring_RockOfAnguish|+5% de movimento e +7,5% de recarga para cada 25% de vida faltando.
+Ring_Rotward|Imunidade à praga PODRIDÃO DA RAIZ.
+Ring_RustedHeirloom|2 cargas de BALUARTE com menos de 50% de vida.
+Ring_Sagestone|+10% de experiência ganha (XP).
+Ring_SapphireDreamstone|Críticos reduzem a espera das habilidades em 4%, no máximo a cada 2s.
+Ring_SealOfTheEmpress|+20 de vida máxima e -5 de vigor máximo.
+Ring_SealedResinLoop|Permite cancelar golpes corpo a corpo no meio com uma esquiva.
+Ring_SecurityHalfMeasure|Usar relíquia gasta 15% da sua vida máxima (não mata) e dá aos aliados a até 8m um escudo de 10% dela por 15s.
+Ring_ShadowOfMisery|+20% de dano dos efeitos negativos que você aplica.
+Ring_ShaedStone|+15% de dano de habilidade.
+Ring_ShardBandedRing|+12% de dano de mod.
+Ring_ShieldAlternator|Ativar um mod que custe 100 de energia ou mais dá um escudo de 20% da vida máxima por 15s. Não acumula.
+Ring_ShinyHogLure|Recarregar dá de 25 a 50 de energia de mod às duas armas, conforme o quanto do pente foi recarregado.
+Ring_SingedRing|+12% de dano em inimigos QUEIMANDO.
+Ring_SiphonFilter|Sua CELERIDADE também vira dano extra na mesma proporção. Ganha CELERIDADE perto (15m) de alguém com LENTIDÃO.
+Ring_SlayersCrest|+25% de dano corpo a corpo atacando pelas costas.
+Ring_SoulFeast|Quando um humano, companheiro ou lacaio cai ou morre, a espera das habilidades diminui 8%.
+Ring_SoulGuard|1 carga de BALUARTE para cada invocação ativa.
+Ring_SoulLink|5% do dano das suas invocações volta para você como vida.
+Ring_SoulShard|+5% em todo o dano para cada invocação ativa, até 15%.
+Ring_SpiritAlternator|Ao receber escudo, 150% do valor dele vira energia de mod.
+Ring_SpiritStone|+10% de geração de energia de mod.
+Ring_StockpileCharger|Pegar munição dá +15% de dano daquele tipo de munição por 20s.
+Ring_StoneOfBalance|+7% em todo o dano.
+Ring_StoneOfContinuance|Habilidades duram 15% mais.
+Ring_StoneOfExpanse|+12% de dano à distância, mas -5% nos outros tipos de dano.
+Ring_StoneOfMalevolence|Dano elemental gera 15% mais energia de mod.
+Ring_StoneOfRevelation|+5% de geração de energia e de dano de mod. Dobra contra alvos EXPOSTOS.
+Ring_StrandOfSinew|+20% de dano dos tiros carregados à distância, mas carregar demora 30% mais.
+Ring_StreamCoupler|Usar uma habilidade regenera 25% da vida máxima em 10s.
+Ring_StrongArmBand|+0,4% em todo o dano para cada 1% de vida cinza. +5% de chance crítica com pelo menos 50% da vida máxima em vida cinza.
+Ring_SubterfugeLink|Matar um inimigo deixa o próximo mod ou habilidade 35% mais rápido de usar. Vale por 15s.
+Ring_SuppressionWard|Imunidade à praga SUPRESSÃO.
+Ring_SymbolOfRoyalty|Esquiva perfeita dá 1 carga de BALUARTE por 10s, até 3.
+Ring_TargetingJewel|+4m de alcance das armas de fogo e -15% de dispersão.
+Ring_TarnishedRing|+30% de dano desarmado.
+Ring_TearOfKaeula|+2 cargas de relíquia.
+Ring_TearOfLydusa|+20% de cura e de roubo de vida. O bônus de cura cai 1,5% para cada 10% de cargas de relíquia gastas.
+Ring_TempestConduit|Levar dano elemental dá +15% em todo o dano e +20 de resistência àquele elemento por 15s.
+Ring_ThalosEyelet|Dá 1 carga de BALUARTE, +2 de regeneração de vigor por segundo por carga e aumenta o limite de cargas para 6.
+Ring_TightlyWoundCoil|Gastar 75% ou mais do pente dá um escudo de 15% da vida máxima por 5s. Não acumula.
+Ring_TimekeepersJewel|Os efeitos negativos que você aplica duram mais. O quanto varia por efeito.
+Ring_TokenOfFavor|+5% em todo o dano. +10% de chance crítica contra alvos EXPOSTOS.
+Ring_ToleranceBand|Armas de fogo carregam 10% mais rápido, e fica mais fácil acertar a carga perfeita.
+Ring_TombDwellersRing|Pular obstáculo, escalar, saltar ou entrar na água dá +10% de movimento por 15s, até 3 vezes. -50% de dano de queda.
+Ring_TransientCord|Usar relíquia dá +10% de chance crítica e +10% de dano crítico por 15s. O bônus cai 1% a cada 1,5s.
+Ring_VacuumSeal|+150% de alcance para puxar sucata. Pegar sucata, ferro ou munição dá um escudo de 15% da vida máxima por 15s.
+Ring_VestigeOfPower|Depois de 5s sem levar dano, +10% de dano à distância e corpo a corpo.
+Ring_WaxSealedRing|Matar dá +4% de dano à distância e corpo a corpo por 15s, até 3 vezes.
+Ring_WhiteGlassBead|Esquiva perfeita dá um escudo de 15% da vida máxima por 10s. Não acumula.
+Ring_WhitePawnStamp|Mods precisam de 10% menos energia.
+Ring_WindHollowCirclet|+12% de velocidade de recarga.
+Ring_Wiredinhibitor|Aplicar um efeito negativo em um inimigo também causa LENTIDÃO por 1s. Cada nova aplicação soma 1s, até 5s.
+Ring_WoodRing|+15% de dano de atordoamento.
+Ring_ZaniasMalice|Acertar ponto fraco dá +5% de dano em ponto fraco por 5s, até 4 vezes.
+Ring_ZoheesRing|Mods duram 20% mais.
+Amulet_AbrasiveWhetstone|+15% de chance crítica e +15% de dano crítico contra inimigos SANGRANDO.
+Amulet_AnkhOfPower|+15% em todo o dano. Usar relíquia aumenta o bônus para 25% por 15s.
+Amulet_BeadsOfTheValorous|Para cada 5% de vida faltando, 1% menos dano recebido e +1% de movimento, até 10 vezes. Dobra com 50% de vida ou menos.
+Amulet_BirthrightOfTheLost|+10% em todo o dano. Esquiva perfeita deixa o atacante e os inimigos a até 3m EXPOSTOS por 15s (recebem 15% mais dano).
+Amulet_BrazenAlloy|A cada segundo, +1,5% de chance crítica e +2,5% de movimento ao mirar, até 10 vezes. Esquivar ou deslizar perde o bônus.
+Amulet_BrewmastersCork|Permite mais 2 poções (preparados) ativas. Você recebe 2% menos dano por preparado ativo.
+Amulet_BrokenPocketWatch|+25 de regeneração de vigor e -50% de gasto de vigor.
+Amulet_ButchersFetish|Golpe corpo a corpo carregado dá +15% de chance crítica e +25% de dano crítico por 5s.
+Amulet_CanineKeepsake|Para cada 5% da vida em vida cinza: +2,5% em todo o dano, +1,5% de chance crítica e +1,5% de dano crítico, até 10 vezes.
+Amulet_CervineKeepsake|Usar relíquia dá +4% de movimento por 30s, até 5 cargas. Quando acaba, devolve 1 carga de relíquia por carga acumulada.
+Amulet_CessationBulbel|Ativar um mod consome todo o seu escudo: a cada 20 de escudo, +4% em todo o dano por 10s, até 10 vezes.
+Amulet_ChainsOfAmplification|+20% de dano em alvos com efeito negativo.
+Amulet_ChefMedal|Esquiva perfeita ativa os efeitos que normalmente exigem usar relíquia.
+Amulet_CleansingStone|Efeitos elementais duram 50% menos em você. Usar relíquia limpa esses efeitos e, ao limpar, cura aliados a até 20m em 25% da sua vida máxima.
+Amulet_CoreBooster|Matar um inimigo dá +50% de dano em ponto fraco por 10s.
+Amulet_CostOfBetrayal|Você fica com só 1 carga de relíquia. Com ela, +25% em todo o dano. Sem ela, recebe 25% mais dano. Após 15s sem carga, recupera 1.
+Amulet_Crisiscore|Levar um golpe que tire mais de 15% da vida máxima ativa seus efeitos de esquiva perfeita e reduz em 15% o dano recebido por 3s. No máximo a cada 3s.
+Amulet_DaredevilsCharm|Para cada peça de armadura vazia: +7,5% em todo o dano e +3,75% de movimento. Feito para jogar sem armadura.
+Amulet_DeathSoakedIdol|+6% em todo o dano para cada um a até 20m com um efeito negativo diferente, até 5 vezes.
+Amulet_DeathsEmbrace|+15% em todo o dano quando a vida não está cheia. Abaixo de 50%, mais 10% e CELERIDADE.
+Amulet_DecayedMargin|3% do dano corpo a corpo vira roubo de vida, e mais 3% para cada 25% de vida faltando. Com a vida cheia, +35% de dano corpo a corpo.
+Amulet_DetonationTrigger|+25% de dano explosivo. Explosões causam QUEIMADURA: de 165 a 495 de dano em 5s.
+Amulet_DifferenceEngine|Com escudo ativo, +20% em todo o dano e 4,5% de roubo de vida.
+Amulet_DownwardSpiral|+10% de cadência de tiro e +15% de velocidade corpo a corpo. Para cada 10% de vida faltando, +4% de dano à distância (até 20%) e +5% corpo a corpo (até 25%).
+Amulet_EchoChamber|+10% de dano explosivo e +25% de área. Explosões deixam o alvo EXPOSTO por 5s, até 15s (recebe 15% mais dano).
+Amulet_EchoOfTheForest|Usar relíquia dá um bônus de 15s. Quando ele acaba, o efeito da relíquia acontece de novo.
+Amulet_EffigyPendant|Com vida cinza: +15% em todo o dano, 10% menos dano recebido e aguenta 1 golpe a mais antes de perdê-la.
+Amulet_EffluviumEnhancer|+25% de dano de ácido e +50% de dano de CORROSÃO.
+Amulet_EmergencySwitch|Abaixo de 50% de vida, a chance de gastar a relíquia cai 50%. A última carga não é gasta, no máximo a cada 30s.
+Amulet_EnergizedNeckCoil|+20% de dano dos efeitos negativos. Aplicar um efeito de dano causa uma explosão de 2m com 20% do dano total dele. Cada alvo, no máximo a cada 5s.
+Amulet_EnergyDiverter|Com escudo ativo, +10% de chance crítica e +15% em todo o dano.
+Amulet_EscalationProtocol|Matar dá +2,5% em todo o dano por 10s, até 10 vezes. Causar dano renova o tempo.
+Amulet_ExhaustValve|Armas esfriam 25% mais rápido e nunca superaquecem. No calor máximo, atiram 20% mais devagar.
+Amulet_FragrantThorn|+20% de dano dos efeitos negativos. Com 4 ou mais efeitos diferentes, o alvo fica EXPOSTO por 15s (recebe 15% mais dano).
+Amulet_FullMoonCirclet|3% do dano à distância vira roubo de vida. Com a vida cheia, +25% de dano à distância.
+Amulet_GiftOfEuphoria|Cada 20 de vigor gasto dá +5% de chance crítica por 5s, até 5 vezes.
+Amulet_GiftOfMelancholy|+25% em todo o dano depois de ficar com o vigor em 100% por 7s.
+Amulet_GiftOfTheUnbound|Remove a parte ruim dos anéis de Fardo (Burden) e dá +5% de movimento por Fardo, até 20%.
+Amulet_GoldenRibbon|+25% de dano de mod. Ativar um mod dá CELERIDADE por 15s.
+Amulet_GunfireSecurityLanyard|O pente recarrega sozinho com o tempo. Não vale para armas de um tiro só.
+Amulet_GunslingersCharm|+15% de cadência de tiro e +25% de velocidade de recarga.
+Amulet_HallowedEgg|Causar dano gastando ao menos 30% do pente dá +10% de dano corpo a corpo por 7s, até 5 vezes.
+Amulet_HangmansNoose|Sua vida fica limitada a 50%, e o resto vira vida cinza permanente. Todo dano recebido vira vida cinza, que não pode ser removida.
+Amulet_Hyperconductor|Dobra as cargas das habilidades, mas a espera delas aumenta 25%. Também dobra a energia de N'Erud da torreta e do drone.
+Amulet_IndexOfTheScribe|+35% de dano de mod e habilidade em ponto fraco.
+Amulet_IndignantFetish|Levar dano dá +20% em todo o dano e reduz em 10% o dano recebido por 15s.
+Amulet_InertOvercharger|Ficar parado por 0,5s dá +20% de cadência de tiro, +15% de recarga e -50% de recuo. Dura 2s depois de se mover.
+Amulet_InsipidTalon|Esquiva perfeita dá +2% em todo o dano e reduz em 1% o dano recebido por 10s, até 15 vezes.
+Amulet_InsulationDriver|Com BALUARTE ativo, +15% em todo o dano e CELERIDADE.
+Amulet_JestersBell|Usar mod ou habilidade dá +15% em todo o dano por 20s. Usá-los fica 35% mais rápido.
+Amulet_KineticShieldExchanger|Com escudo ativo, +25% de dano de mod e +30% de energia de mod.
+Amulet_KuriKuriCharm|Para cada 10% de vida faltando (até 50%), usar relíquia fica 10% mais rápido e há 7% de chance de não gastar a carga.
+Amulet_LaemirCenser|Mods duram 50% mais, mas custam 10% mais energia.
+Amulet_LegacyProtocol|-20% no tempo de espera das habilidades, que também duram 15% mais.
+Amulet_LetosAmulet|-40% de peso e -35% de gasto de vigor. Ótimo com armadura pesada.
+Amulet_MagnifyingGlass|Habilidades e mods duram 30% mais e têm área 20% maior.
+Amulet_MatriarchsInsignia|+35% de dano corpo a corpo, e cada golpe que acerta devolve 10 de vigor.
+Amulet_MoonStone|+15% de velocidade de recarga. A cada terceira recarga manual, recarrega as duas armas e dá +15% de dano à distância por 10s.
+Amulet_NavigatorsPendant|+25 de vida, +25 de vigor e -10 de peso.
+Amulet_NeckboneNecklace|Efeitos negativos causam 50% menos dano em você. +25% de dano enquanto sofre um efeito negativo ou praga.
+Amulet_NecklaceOfFlowingLife|+100% de conversão de vida cinza em vida. Ao converter, ganha 5x o valor em energia de mod.
+Amulet_NecklaceOfSupremacy|Depois de 5s sem levar dano, +15% em todo o dano. Com a vida cheia, 30%.
+Amulet_NightmareSpiral|10% do dano à distância vira roubo de vida, mas as curas perdem 95% do efeito.
+Amulet_NightweaversGrudge|+15% de chance crítica e CELERIDADE perto (20m) de alguém com efeito negativo.
+Amulet_NimuesRibbon|+50% de cura das relíquias. Usar relíquia dá CELERIDADE por 25s.
+Amulet_OneEyedJokerIdol|Esquivar para trás cria uma carta por 1s. Se ela absorver dano, +25% de chance crítica por 5s. Essa esquiva gasta 15% mais vigor.
+Amulet_OneTrueKingSigil|+20% de dano de mod. Os anéis Faerin's Sigil e Faelin's Sigil ficam 50% mais fortes por anel equipado.
+Amulet_OnyxPendulum|Cada 100 de dano com arma de fogo multiplica o dano da arma guardada em 1,02x por 15s, até 10 vezes.
+Amulet_OrnateAmulet|Usar uma habilidade dá +5% em todo o dano por 10s, até 5 vezes.
+Amulet_ParticipationMedal|+10 de vida, +10 de vigor, +10% de movimento e 10% menos dano recebido.
+Amulet_ProfaneSoulStone|Invocações causam 30% mais dano e andam 15% mais rápido, mas você perde 10% da redução de dano por invocação ativa.
+Amulet_QuantumMemory|Deslizar em combate recarrega a arma em uso. Com esquiva perfeita no deslize, recarrega as duas.
+Amulet_RangeFinder|Matar dá +10% de dano à distância e +2m de alcance por 10s, até 3 vezes. Acertar ponto fraco renova o tempo.
+Amulet_RavagersMark|+20% de dano em alvos SANGRANDO. Sobe para 30% se o alvo tiver 50% de vida ou menos.
+Amulet_ReactionChain|+20% de dano de mod. Ativar um mod devolve 50% da energia gasta para o mod da arma guardada.
+Amulet_RedDoeSigil|+30% de cura das relíquias. Dobra com menos de 50% de vida.
+Amulet_ReedOfTheVaunnt|Ativar um mod dá +15% de geração de energia de mod por 10s. 20% de chance de não gastar a carga do mod.
+Amulet_RelayDevice|Trocar de arma dá +20% de dano à distância por 1,5s, mais 0,5s para cada bala no pente, até 15s.
+Amulet_RustedNavigatorsPendant|+20 de vida, +20 de vigor e -15 de peso.
+Amulet_Samoflange|Levar dano direto dá 60% de redução de dano por 5s. Depois, você recebe 15% mais dano por 10s.
+Amulet_ScavengersBauble|+50% de sucata coletada. Pega sozinho os materiais próximos.
+Amulet_ShadeBloomCrystal|+35% de dano, alternando a cada 5s entre físico e elemental.
+Amulet_ShockDevice|+25% de dano de choque e +50% de dano de SOBRECARGA.
+Amulet_ShortCircuit|Com escudo ativo, +10% de chance crítica e de dano crítico, e a espera das habilidades cai 6% a cada 5s.
+Amulet_SilverRibbon|+25% de dano de habilidade. Usar uma habilidade dá CELERIDADE por 15s.
+Amulet_SinisterTotem|Aplicar efeito negativo aumenta o dano desses efeitos em 1% por 15s, até 50 vezes.
+Amulet_SoulAnchor|+20% em todo o dano com pelo menos 1 invocação ativa.
+Amulet_SoulStone|Invocações causam 30% mais dano e andam 30% mais rápido.
+Amulet_SpiritWispAmulet|Ativar um mod reduz a espera das habilidades em 3% para cada 300 de energia de mod gasta.
+Amulet_StalkersBrand|+12,5% de dano à distância e +15% corpo a corpo. Dobra em inimigos que não estão mirando em você.
+Amulet_StoneshapersChisel|Depois de 10s sem usar o tiro principal, +25% em todo o dano. Atirar cancela na hora. Bom para builds de mod e habilidade.
+Amulet_TalismanOfTheSun|+25% de dano de fogo e +50% de dano de QUEIMADURA.
+Amulet_TimekeepersForfeit|+50% de dano dos efeitos negativos, mas o que você aplica no inimigo também pega em você.
+Amulet_ToxicReleaseValve|Trocar de arma solta uma nuvem tóxica de 7m: de 60,5 a 170,5 de dano de ácido, mais CORROSÃO com 280 de dano em 7s. No máximo a cada 3s.
+Amulet_TwistedIdol|+35% de eficácia da armadura e -20 de peso.
+Amulet_VengeanceIdol|+30% em todo o dano com menos de 50% de vida.
+Amulet_VoidIdol|+30% de velocidade de recarga. Recarregar gasta só 50% do pente da munição reserva.
+Amulet_VolatileCartridge|+1% de chance crítica e de dano crítico das explosões para cada 5% da vida máxima coberta por escudo.
+Amulet_WeightlessWeight|Para cada 5 de peso da armadura, +0,75% de movimento e -0,75% de gasto de vigor. Bom com armadura pesada.
+Amulet_WhisperingMarble|3 cargas de BALUARTE. +2% em todo o dano por carga de BALUARTE.
+Amulet_WornDogTags|+15% de cadência de tiro e de recarga, e -15% no tempo de carregar tiros.
+Amulet_ZeroDivide|Munição reserva infinita e +15% de dano à distância.
+Amulet_ZeroHour|+20% em todo o dano e +10% de chance crítica. Cada categoria de peso acima de LEVE tira 5% do dano e 2,5% da chance crítica.
+Relic_BloodlessHeart|Uso 50% mais rápido. Ao usar, um escudo evita quase todo o dano por 3s. Não protege de algumas mortes instantâneas.
+Relic_BloomingHeart|Ao usar, cura 35% da vida máxima em 5s e solta 3 orbes, que curam 35% da vida máxima em 5s cada e duram 20s.
+Relic_BrokenHeart|Uso 50% mais rápido. Sozinha, soma ou tira 2 de vida por segundo até ficar em 50%. Ao usar, deixa a vida em 50%. Outras curas não a afetam.
+Relic_ConstrainedHeart|Ao usar, regenera 20 de vida por segundo por 5s e dá 2 cargas de BALUARTE durante a cura.
+Relic_CrystalHeart|Ao usar, regenera 100% da vida máxima em 10s. Nesse tempo (10s), você anda 50% mais devagar e recebe 25% menos dano.
+Relic_DecayedHeart|Ao usar, os próximos 3 golpes de inimigos que você levar regeneram 40 de vida em 3s cada. Vale por 30s.
+Relic_DivertingHeart|Não cura. Ao usar, a espera das habilidades cai 1s a mais por segundo, por 15s.
+Relic_EnlargedHeart|Uso duas vezes mais rápido. Ao usar, cura 140 de vida em 0,5s. Tem metade das cargas.
+Relic_GossamerHeart|Esquiva com 1 quadro a mais de invulnerabilidade. Ao usar, mais 2 quadros por 15s.
+Relic_LatentHeart|Ao usar, absorve 95% do dano por 5s. Depois, você recebe esse dano aos poucos: 10% dele por segundo, por 10s. Não vale para o escudo.
+Relic_LifelessHeart|Não cura. Uso 50% mais rápido e o dobro de cargas. Bom para ativar efeitos de "usar relíquia".
+Relic_PaperHeart|Ao usar, cura 100% da vida e dá 10 cargas de vida de papel. Após 10s, cada carga vira 10% de vida cinza. Causar 75 de dano remove 1 carga.
+Relic_ProfaneHeart|+3% de roubo de vida sempre. Ao usar, +50% de eficácia do roubo de vida por 15s.
+Relic_PulsingHeart|Ao usar, solta um pulso a cada 3s por 15s, curando 20 de vida em 0,5s dos aliados a até 7m.
+Relic_QuiltedHeart|Não cura direto. Ao usar, por 20s você não gasta vigor e cada esquiva cura 15 de vida em 0,25s.
+Relic_ReprocessedHeart|Ao usar, transforma 5 de vida por segundo em vida cinza e gera 40 de energia de mod por segundo nas duas armas, por 25s. Não mata.
+Relic_ResonatingHeart|Ao usar, regenera 50% da vida máxima em 5s. A cura que passar do limite é dobrada e volta aos poucos em 20s.
+Relic_RipenedHeart|Ao usar, cura 35 de vida em 0,5s e mais 70 em 5s.
+Relic_RunedHeart|Ao usar, regenera 5 de vida por segundo e gera 500 de energia de mod em 10s para as duas armas.
+Relic_SalvagedHeart|Uso 25% mais rápido. Ao usar, cura 30 de vida em 0,25s e recupera 300% da vida cinza atual.
+Relic_ShieldedHeart|Ao usar, dá um escudo de 100% da vida máxima por 20s ou até ser quebrado.
+Relic_SiphonHeart|Ao usar, 10% do dano que você causa vira roubo de vida por 15s.
+Relic_TormentedHeart|Uso 25% mais rápido. Ao usar, causa de 150 a 450 de dano explosivo a até 5m e cura 20% do dano causado.
+Relic_TranquilHeart|Regenera 2 de vida por segundo sempre. Ao usar, dobra toda a regeneração de vida por 15s.
+Relic_UnsulliedHeart|Ao usar, cura o equivalente a 100% da sua vida atual em 0,5s. Quanto mais vida você tem, mais cura.
+Relic_VoidHeart|Ao usar, você recebe 50% menos dano por 4s. Depois, cura 100% da vida que falta em 0,75s.
