@@ -1,4 +1,6 @@
-# Painel de Itens para Remnant 2
+# 🐺 Lone Trainer para Remnant 2
+
+![Lone Trainer](imagens/painel.png)
 
 Um painel que faz cair qualquer item no **Remnant 2**. Você clica em **Dropar** e o item aparece no chão, do lado do seu personagem.
 
@@ -11,7 +13,7 @@ Você precisa dos **dois**. Clique em cada um para baixar:
 | | Arquivo | Para que serve | Onde vai |
 |---|---|---|---|
 | **1** | **[⬇️ remnant.zip](https://github.com/habinet0308/remnant2-painel-itens/raw/main/remnant.zip)** | É o mod. Sem ele nada funciona. | Na **pasta do jogo** |
-| **2** | **[⬇️ Lista de itens mod Remnant.zip](https://github.com/habinet0308/remnant2-painel-itens/raw/main/Lista%20de%20itens%20mod%20Remnant.zip)** | É o painel com os botões e as listas de itens. | Em **Documentos** |
+| **2** | **[⬇️ Lone Trainer.zip](https://github.com/habinet0308/remnant2-painel-itens/raw/main/Lone%20Trainer.zip)** | É o painel com os botões e as listas de itens. | Em **Documentos** |
 
 Eles vão para a sua pasta **Downloads**. Não precisa baixar mais nada desta página.
 
@@ -48,7 +50,7 @@ O Windows às vezes bloqueia arquivos baixados da internet. Faça isto com **cad
 4. Clique em **OK**.
 5. Clique com o botão direito no arquivo de novo, escolha **Extrair Tudo...** e clique em **Extrair**.
 
-✅ **Deu certo se:** agora existem duas **pastas** em Downloads, uma chamada `remnant` e outra chamada `Lista de itens mod Remnant`.
+✅ **Deu certo se:** agora existem duas **pastas** em Downloads, uma chamada `remnant` e outra chamada `Lone Trainer`.
 
 ## Passo 3: abra a pasta do jogo
 
@@ -96,8 +98,8 @@ O Windows às vezes bloqueia arquivos baixados da internet. Faça isto com **cad
 
 ## Passo 6: guarde o painel em um lugar seu
 
-1. Abra **Downloads** e depois a pasta `Lista de itens mod Remnant`.
-2. Copie a pasta **`Painel Remnant 2`** para **Documentos**.
+1. Abra **Downloads** e depois a pasta `Lone Trainer` que você extraiu.
+2. Lá dentro tem outra pasta chamada **`Lone Trainer`** e uma chamada `Listas`. Copie a pasta **`Lone Trainer`** para **Documentos**.
 
 ⚠️ **Não** coloque o painel dentro da pasta do jogo.
 
@@ -105,8 +107,8 @@ O Windows às vezes bloqueia arquivos baixados da internet. Faça isto com **cad
 
 1. **Deixe o jogo aberto**, com o personagem andando no mundo.
 2. Aperte **Alt + Tab** para sair do jogo sem fechar.
-3. Vá em **Documentos** e abra a pasta `Painel Remnant 2`.
-4. Dê dois cliques em **`Abrir Painel`** (o arquivo `.cmd`).
+3. Vá em **Documentos** e abra a pasta `Lone Trainer`.
+4. Dê dois cliques em **`Abrir Lone Trainer`** (o arquivo `.cmd`).
 5. Se aparecer uma tela azul **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**. Ela aparece porque o painel não é de uma empresa conhecida.
 6. Espere uns segundos até o painel abrir.
 
@@ -123,7 +125,10 @@ O Windows às vezes bloqueia arquivos baixados da internet. Faça isto com **cad
 3. **(4)** Clique em **Dropar** em **um** item.
 4. Volte para o jogo com **Alt + Tab**. O item está no chão, perto do personagem. É só pegar.
 
-Se quiser achar um item pelo nome, digite no campo **Buscar (2)**. Os nomes são em **inglês**: digite `ring`, `heart` ou `shotgun`, por exemplo.
+Para achar um item, digite no campo de busca **(2)**:
+
+- **Pelo nome**, em inglês: `ring`, `heart` ou `shotgun`
+- **Pelo efeito**, em português: `regenera vida`, `chance critica` ou `escudo`. Vale para anéis, amuletos e relíquias.
 
 **Pronto, está instalado!** 
 
@@ -134,7 +139,7 @@ Se quiser achar um item pelo nome, digite no campo **Buscar (2)**. Os nomes são
 Não precisa instalar de novo. É só:
 
 1. Abrir o jogo e entrar com o personagem.
-2. Abrir o `Abrir Painel`.
+2. Abrir o `Abrir Lone Trainer`.
 3. Esperar a bolinha verde e clicar em **Dropar**.
 
 💡 Quer o painel por cima do jogo? Nas opções de vídeo do jogo, escolha **janela sem bordas** e marque **Sempre no topo** no painel.
@@ -143,14 +148,13 @@ Não precisa instalar de novo. É só:
 
 | No painel | O que faz |
 |---|---|
-| **Dropar** | Faz o item cair |
-| **Buscar** | Procura pelo nome em inglês |
+| **Dropar** | Faz o item cair. Depois o botão vira **De novo**, para você saber o que já dropou. |
+| **Busca** | Procura pelo nome em inglês ou pelo efeito em português |
 | ⭐ **Estrela** | Guarda o item na aba Favoritos |
-| **Nível das armas** | O nível em que a arma cai. O máximo é 255. |
-| **Nível das armaduras** | O nível em que a armadura cai. O máximo é 255. |
+| **Nível** | O nível em que o item cai. Aparece em armas, armaduras, mutadores e fragmentos. O máximo do jogo é **255**. |
 | **Cópias** | Quantas vezes o item cai |
 | **Quantidade** | Para materiais, consumíveis e munição. Exemplo: 1000 de sucata (`Scraps`). |
-| **Dropar todos da lista** | Dropa **tudo** que está aparecendo. Cuidado! |
+| **Dropar todos** | Dropa **tudo** que está aparecendo. Cuidado! |
 | **Parar fila** | Cancela o que ainda não caiu |
 
 | Bolinha | O que significa | O que fazer |
@@ -177,7 +181,7 @@ Os arquivos estão na pasta errada. Refaça os passos 3 e 4. O arquivo `UE4SS` t
 <details>
 <summary><b>O painel não abre</b></summary>
 
-Confira se você **extraiu** o arquivo (passo 2). Se abrir o painel direto de dentro do zip, ele não funciona. Confira também se a pasta tem `Abrir Painel`, `Painel.ps1` e `itens.csv` juntos.
+Confira se você **extraiu** o arquivo (passo 2). Se abrir o painel direto de dentro do zip, ele não funciona. Confira também se a pasta tem `Abrir Lone Trainer`, `LoneTrainer.ps1` e `itens.csv` juntos.
 </details>
 
 <details>
@@ -201,7 +205,7 @@ Olhe no chão em volta do personagem. Se não caiu, teste outro item. Estes cinc
 <details>
 <summary><b>A arma veio com metade do nível</b></summary>
 
-É normal. O próprio jogo ajusta algumas armas especiais. Pedindo 250, elas podem vir com 125.
+É normal. Ao pegar a arma do chão, o próprio jogo ajusta o nível pela sua arma mais forte. Pedindo 250, algumas especiais podem vir com 125.
 </details>
 
 <details>
@@ -220,7 +224,7 @@ Mods que mexem no jogo às vezes causam alerta. Se não se sentir seguro, não i
 
 1. Feche o jogo e abra a pasta `Win64` (passo 3).
 2. Apague **só** estes 4: a pasta `Mods` e os arquivos `dwmapi`, `UE4SS` e `UE4SS-settings`.
-3. Apague a pasta `Painel Remnant 2` de Documentos.
+3. Apague a pasta `Lone Trainer` de Documentos.
 
 ⚠️ Não apague mais nada da pasta do jogo. Se apagar algo sem querer, na Steam clique com o botão direito no jogo e vá em **Propriedades > Arquivos instalados > Verificar integridade**.
 
@@ -246,6 +250,6 @@ Os três números são: **cópias**, **quantidade** e **nível**. As listas em P
 
 - Listas de itens originais e pacote do console: Rubão Games
 - [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), que permite rodar mods em Lua no jogo (licença MIT, incluída no `remnant.zip`)
-- Separação das armas por tipo conferida com o [Remnant 2 Toolkit](https://github.com/joshpayette/remnant2-toolkit)
+- Nomes, efeitos e separação das armas conferidos com o [Remnant 2 Toolkit](https://github.com/joshpayette/remnant2-toolkit)
 
 Os mods de terceiros pertencem aos seus autores. Se você é autor de algum deles e quer que seja retirado, abra uma **Issue**.
