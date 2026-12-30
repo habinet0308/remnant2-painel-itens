@@ -39,11 +39,13 @@ function Find-Jogo {
     return ''
 }
 if (-not $Cfg.Pasta -or -not (Test-Path -LiteralPath $Cfg.Pasta)) { $Cfg.Pasta = Find-Jogo }
+$script:PastaInv = if ($Cfg.Pasta) { Join-Path $Cfg.Pasta 'Mods\PainelInventario' } else { '' }
 $script:PastaMod = if ($Cfg.Pasta) { Join-Path $Cfg.Pasta 'Mods\PainelDrop' } else { '' }
 
 # ---------- ícones das abas (desenhados em 16x16) ----------
 $script:Icones = @{}
 $desenhos = @{
+    'Meu inventário'         = 'M5,4 V3 C5,1.5 6,1 8,1 C10,1 11,1.5 11,3 V4 C13,4.5 14,6 14,8 V15 H2 V8 C2,6 3,4.5 5,4 Z M6.5,3.8 H9.5 V3 C9.5,2.5 9,2.4 8,2.4 C7,2.4 6.5,2.5 6.5,3 Z M5,9 H11 V12 H5 Z'
     'Favoritos'              = 'M8,1 L10,6 L15,6.3 L11,9.7 L12.4,15 L8,12 L3.6,15 L5,9.7 L1,6.3 L6,6 Z'
     'Tudo'                   = 'M1,1 H7 V7 H1 Z M9,1 H15 V7 H9 Z M1,9 H7 V15 H1 Z M9,9 H15 V15 H9 Z'
     'Armas curtas'           = 'M1,4 H15 V8 H8.5 L7.5,10 H6 L5,14.5 H1.5 L3,8 H1 Z'
@@ -96,8 +98,12 @@ $script:Itens = foreach ($i in (Import-Csv -LiteralPath (Join-Path $Raiz 'itens.
         Icone = $Icones[$i.Categoria]
         Estrela = $(if ($Favs.Contains($i.Classe)) { [string][char]0x2605 } else { [string][char]0x2606 })
         TextoBotao = 'Dropar'; CorBotao = '#B51F43'
+        VisEstrela = 'Visible'; Pode = $true
     }
 }
+
+$script:PorClasse = @{}
+foreach ($i in $Itens) { $PorClasse[($i.Classe -split '\.')[-1].ToLowerInvariant()] = $i }
 
 # ---------- janela ----------
 [xml]$xaml = @'
@@ -215,6 +221,7 @@ $script:Itens = foreach ($i in (Import-Csv -LiteralPath (Join-Path $Raiz 'itens.
         </Grid>
         <DockPanel DockPanel.Dock="Top" Margin="0,0,8,12">
           <Button x:Name="Todos" DockPanel.Dock="Right" Content="Dropar todos"/>
+          <Button x:Name="Atualizar" DockPanel.Dock="Right" Content="Atualizar" Visibility="Collapsed"/>
           <StackPanel Orientation="Horizontal"><TextBlock x:Name="Titulo" FontSize="21" FontWeight="SemiBold" VerticalAlignment="Center"/><TextBlock x:Name="Contagem" Foreground="#B9A9B2" Margin="11,5,0,0" VerticalAlignment="Center"/></StackPanel>
         </DockPanel>
         <WrapPanel DockPanel.Dock="Top" Margin="0,0,8,8">
@@ -223,7 +230,7 @@ $script:Itens = foreach ($i in (Import-Csv -LiteralPath (Join-Path $Raiz 'itens.
           <StackPanel x:Name="CampoMutador" Orientation="Horizontal" Margin="0,0,20,6"><TextBlock Text="Nível do mutador" Style="{StaticResource Rotulo}"/><TextBox x:Name="NivelMutador" Width="58" ToolTip="No jogo normal vai até 10. O máximo aceito é 255."/></StackPanel>
           <StackPanel x:Name="CampoFragmento" Orientation="Horizontal" Margin="0,0,20,6"><TextBlock Text="Nível do fragmento" Style="{StaticResource Rotulo}"/><TextBox x:Name="NivelFragmento" Width="58" ToolTip="O padrão da lista é 31. O máximo aceito é 255."/></StackPanel>
           <StackPanel x:Name="CampoQuantidade" Orientation="Horizontal" Margin="0,0,20,6"><TextBlock Text="Quantidade" Style="{StaticResource Rotulo}"/><TextBox x:Name="Quantidade" Width="78" Text="1" ToolTip="Vale para materiais, consumíveis e munição"/></StackPanel>
-          <StackPanel Orientation="Horizontal" Margin="0,0,0,6"><TextBlock Text="Cópias" Style="{StaticResource Rotulo}"/><TextBox x:Name="Copias" Width="50" Text="1" ToolTip="Quantas vezes o item cai (até 50)"/></StackPanel>
+          <StackPanel x:Name="CampoCopias" Orientation="Horizontal" Margin="0,0,0,6"><TextBlock Text="Cópias" Style="{StaticResource Rotulo}"/><TextBox x:Name="Copias" Width="50" Text="1" ToolTip="Quantas vezes o item cai (até 50)"/></StackPanel>
           <TextBlock x:Name="AvisoNivel" Foreground="#A08E98" VerticalAlignment="Center" Margin="18,0,0,6"/>
         </WrapPanel>
         <Border DockPanel.Dock="Bottom" Background="#19171F" CornerRadius="9" Margin="0,10,8,0" Padding="14,8" MinHeight="46"><DockPanel>
@@ -235,8 +242,8 @@ $script:Itens = foreach ($i in (Import-Csv -LiteralPath (Join-Path $Raiz 'itens.
             <ListBox.ItemTemplate><DataTemplate><DockPanel>
               <Border DockPanel.Dock="Left" Width="38" Height="38" CornerRadius="8" Background="#33232C" Margin="0,0,13,0" VerticalAlignment="Center">
                 <Viewbox Width="19" Height="19"><Canvas Width="16" Height="16"><Path Data="{Binding Icone}" Fill="#F44463"/></Canvas></Viewbox></Border>
-              <Button Tag="dropar" DockPanel.Dock="Right" Content="{Binding TextoBotao}" Background="{Binding CorBotao}" Width="100" FontWeight="SemiBold" Margin="6,0,0,0"/>
-              <Button Tag="favorito" DockPanel.Dock="Right" Content="{Binding Estrela}" Foreground="#F44463" Background="Transparent" FontSize="17" Padding="8,3" Margin="8,0,0,0" ToolTip="Favoritar"/>
+              <Button Tag="dropar" DockPanel.Dock="Right" Content="{Binding TextoBotao}" IsEnabled="{Binding Pode}" Background="{Binding CorBotao}" Width="100" FontWeight="SemiBold" Margin="6,0,0,0"/>
+              <Button Tag="favorito" DockPanel.Dock="Right" Content="{Binding Estrela}" Foreground="#F44463" Background="Transparent" FontSize="17" Padding="8,3" Margin="8,0,0,0" ToolTip="Favoritar" Visibility="{Binding VisEstrela}"/>
               <StackPanel VerticalAlignment="Center">
                 <TextBlock Text="{Binding Nome}" FontSize="15" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
                 <TextBlock Text="{Binding Descricao}" Visibility="{Binding VisDesc}" TextWrapping="Wrap" Foreground="#DDD3D8" Margin="0,3,0,2"/>
@@ -261,8 +268,8 @@ $script:Itens = foreach ($i in (Import-Csv -LiteralPath (Join-Path $Raiz 'itens.
 </Window>
 '@
 $script:Janela = [Windows.Markup.XamlReader]::Load((New-Object Xml.XmlNodeReader $xaml))
-foreach ($n in 'Instalar', 'Topo', 'Luz', 'Estado', 'Busca', 'Dica', 'Limpar', 'Titulo', 'Contagem', 'NivelArma', 'NivelArmadura', 'Copias', 'Quantidade', 'CampoArma', 'CampoArmadura', 'NivelMutador', 'NivelFragmento', 'CampoMutador', 'CampoFragmento', 'AvisoNivel', 'CampoQuantidade',
-    'Parar', 'Todos', 'Rodape', 'Categorias', 'Lista', 'Vazio', 'Confirma', 'ConfTitulo', 'ConfTexto', 'ConfSim', 'ConfNao') {
+foreach ($n in 'Instalar', 'Topo', 'Luz', 'Estado', 'Busca', 'Dica', 'Limpar', 'Titulo', 'Contagem', 'NivelArma', 'NivelArmadura', 'Copias', 'Quantidade', 'CampoArma', 'CampoArmadura', 'NivelMutador', 'NivelFragmento', 'CampoMutador', 'CampoFragmento', 'AvisoNivel', 'CampoQuantidade', 'CampoCopias',
+    'Parar', 'Todos', 'Atualizar', 'Rodape', 'Categorias', 'Lista', 'Vazio', 'Confirma', 'ConfTitulo', 'ConfTexto', 'ConfSim', 'ConfNao') {
     Set-Variable -Scope Script -Name "ui$n" -Value $Janela.FindName($n)
 }
 $icone = Join-Path $Raiz 'lobo.ico'
@@ -341,7 +348,8 @@ function Update-AvisoNivel {
     $uiAvisoNivel.Foreground = if ($passou) { '#FF8FA3' } else { '#A08E98' }
 }
 
-function Show-Confirma([string]$titulo, [string]$texto, [scriptblock]$acao) {
+function Show-Confirma([string]$titulo, [string]$texto, [scriptblock]$acao, [string]$botao = 'Dropar') {
+    $uiConfSim.Content = $botao
     $script:AoConfirmar = $acao
     $uiConfTitulo.Text = $titulo
     $uiConfTexto.Text = $texto
@@ -350,17 +358,156 @@ function Show-Confirma([string]$titulo, [string]$texto, [scriptblock]$acao) {
 }
 function Hide-Confirma { $uiConfirma.Visibility = 'Collapsed'; $script:AoConfirmar = $null }
 
+# ---------- inventário ----------
+# O mod do inventário é separado do que dropa: desligar um não afeta o outro.
+$script:Inventario = $null      # $null = ainda não foi lido
+$script:EsperaInv = $null       # pedido em andamento: Senha, Limite, Ao (o que fazer com a resposta)
+$script:MotivoInv = ''
+
+function Test-InvInstalado {
+    $destino = Join-Path $PastaInv 'Scripts\main.lua'
+    $origem = Join-Path $Raiz 'mod\PainelInventario\Scripts\main.lua'
+    return ($PastaInv -and (Test-Path -LiteralPath $destino) -and (Test-Path -LiteralPath (Join-Path $PastaInv 'enabled.txt')) -and ([IO.File]::ReadAllText($destino) -ceq [IO.File]::ReadAllText($origem)))
+}
+function Install-Inv {
+    New-Item -ItemType Directory -Force -Path (Join-Path $PastaInv 'Scripts') | Out-Null
+    Copy-Item -LiteralPath (Join-Path $Raiz 'mod\PainelInventario\Scripts\main.lua') -Destination (Join-Path $PastaInv 'Scripts\main.lua') -Force
+    [IO.File]::WriteAllText((Join-Path $PastaInv 'enabled.txt'), '')
+}
+
+function Send-PedidoInv([string]$pedido, [string]$resto, [scriptblock]$ao) {
+    if ($EsperaInv) { Set-Aviso 'Espere a resposta do jogo.'; return $false }
+    $senha = [Guid]::NewGuid().ToString('N').Substring(0, 12)
+    try {
+        # Grava ao lado e renomeia, para o jogo nunca ler um pedido pela metade.
+        $tmp = Join-Path $PastaInv 'pedido.tmp'
+        [IO.File]::WriteAllText($tmp, "$pedido|$senha$resto`n", $Utf8)
+        Move-Item -LiteralPath $tmp -Destination (Join-Path $PastaInv 'pedido.txt') -Force
+    }
+    catch { Set-Aviso 'Não consegui falar com o jogo. Tente de novo.' -Erro; return $false }
+    $script:EsperaInv = @{ Senha = $senha; Limite = (Get-Date).AddSeconds(6); Ao = $ao }
+    $relogioInv.Start()
+    return $true
+}
+
+function Read-RespostaInv {
+    $e = $EsperaInv
+    if (-not $e) { $relogioInv.Stop(); return }
+    $linhas = $null
+    try { $linhas = [IO.File]::ReadAllLines((Join-Path $PastaInv 'resposta.txt')) } catch { }
+    if ($linhas -and $linhas.Count -ge 2 -and $linhas[-1] -eq 'fim' -and $linhas[0].StartsWith("$($e.Senha)|")) {
+        $relogioInv.Stop(); $script:EsperaInv = $null
+        $cab = $linhas[0].Split('|')
+        if ($linhas.Count -gt 2 -or $cab[1] -eq 'ok') { $script:Inventario = @(ConvertTo-Inventario $linhas) }
+        & $e.Ao ($cab[1] -eq 'ok') $cab[2]
+    }
+    elseif ((Get-Date) -gt $e.Limite) {
+        $relogioInv.Stop(); $script:EsperaInv = $null
+        # Sem resposta, o pedido não pode ficar guardado e ser atendido mais tarde.
+        Remove-Item -LiteralPath (Join-Path $PastaInv 'pedido.txt') -Force -ErrorAction SilentlyContinue
+        & $e.Ao $false 'O jogo não respondeu. Clique em Atualizar para conferir. Se acabou de ativar o inventário, feche e abra o jogo.'
+    }
+}
+
+function ConvertTo-Inventario([string[]]$linhas) {
+    foreach ($l in $linhas[1..($linhas.Count - 2)]) {
+        $p = $l.Split('|')
+        if ($p.Count -lt 7) { continue }
+        $base = $PorClasse[($p[1] -split '\.')[-1].ToLowerInvariant()]
+        # Mostra só o que está no catálogo; peças internas do jogo ficam de fora.
+        if (-not $base -or $p[5] -eq '1') { continue }
+        $motivo = if ($p[4] -ne '-1') { 'equipado' } elseif ($p[6] -eq '1') { 'encaixado em arma' } elseif ($base.Categoria -eq 'Missão') { 'item de missão' } else { '' }
+        $partes = @($base.Categoria)
+        if ($base.Categoria -like 'Armas *' -or $base.Categoria -in 'Mutadores', 'Fragmentos') { $partes += "nível $($p[3])" }
+        if ([int]$p[2] -gt 1) { $partes += "$($p[2]) unidades" }
+        if ($motivo) { $partes += $motivo }
+        [pscustomobject]@{
+            Inventario = $true; Id = [int]$p[0]; ClasseJogo = $p[1]; Qtd = [int]$p[2]
+            Nome = $base.Nome; Categoria = $base.Categoria; Classe = $base.Classe
+            Descricao = $base.Descricao; VisDesc = $base.VisDesc; Icone = $base.Icone
+            Detalhe = $partes -join '  ·  '
+            BuscaNome = $base.BuscaNome; Busca = "$($base.Busca) $(ConvertTo-Busca $motivo)"
+            Estrela = ''; VisEstrela = 'Collapsed'; Pode = (-not $motivo)
+            TextoBotao = $(if ($motivo -eq 'item de missão') { 'Protegido' } elseif ($motivo) { 'Em uso' } else { 'Remover' }); CorBotao = '#33232C'
+        }
+    }
+}
+
+# Guarda uma cópia do save antes de cada remoção; sem a cópia, nada é removido.
+function Save-Copia {
+    $origem = Join-Path $env:USERPROFILE 'Saved Games\Remnant2\Steam'
+    if (-not @(Get-ChildItem -LiteralPath $origem -Recurse -Filter 'profile.sav' -ErrorAction SilentlyContinue).Count) { throw 'save não encontrado' }
+    $pasta = Join-Path $Raiz 'Copias do save'
+    $destino = Join-Path $pasta (Get-Date -Format 'yyyy-MM-dd HH-mm-ss-fff')
+    New-Item -ItemType Directory -Force -Path $pasta | Out-Null
+    Copy-Item -LiteralPath $origem -Destination $destino -Recurse
+    if (-not @(Get-ChildItem -LiteralPath $destino -Recurse -Filter 'profile.sav').Count) { throw 'a cópia ficou incompleta' }
+}
+
+function Request-Inventario {
+    if (-not $PastaInv) { return }
+    if (Send-PedidoInv 'listar' '' { param($ok, $msg) $script:MotivoInv = $msg; if ($ok) { Set-Aviso "✓  $(@($Inventario).Count) itens no inventário" } else { Set-Aviso $msg -Erro }; Show-SeInventario }) { Set-Aviso 'Lendo seu inventário...' }
+}
+function Show-SeInventario {
+    $AbaInv.Qtd = if ($null -eq $Inventario) { '' } else { @($Inventario).Count }
+    $uiCategorias.Items.Refresh()
+    if ("$($uiCategorias.SelectedItem.Nome)" -eq 'Meu inventário') { Update-Lista }
+}
+
+function Remove-DoInventario($item) {
+    $qtd = 1
+    if ($item.Qtd -gt 1) { $qtd = Get-Numero $uiQuantidade 1 $item.Qtd 1 }
+    $script:PendenteInv = $item; $script:QtdInv = $qtd
+    $quanto = if ($item.Qtd -gt 1) { "Vão sair $qtd de $($item.Qtd)." } else { 'Ele sai do personagem que você está usando agora.' }
+    Show-Confirma "Remover $($item.Nome)?" "$quanto Isso não tem desfazer. Antes, guardo uma cópia do seu save." {
+        try { Save-Copia } catch { Set-Aviso "Nada foi removido: não consegui copiar o save ($($_.Exception.Message))." -Erro; return }
+        $script:NomeInv = $PendenteInv.Nome
+        if (Send-PedidoInv 'remover' "|$($PendenteInv.Id)|$($PendenteInv.ClasseJogo)|$QtdInv" { param($ok, $msg) if ($ok) { Set-Aviso "✓  $NomeInv removido" } else { Set-Aviso "$NomeInv não foi removido: $msg" -Erro }; Show-SeInventario }) { Set-Aviso "Removendo $NomeInv..." }
+    } 'Remover'
+}
+
+function Update-ListaInventario {
+    $termos = @((ConvertTo-Busca $uiBusca.Text).Split(' ', [StringSplitOptions]::RemoveEmptyEntries))
+    $r = New-Object Collections.ArrayList
+    foreach ($i in $Inventario) {
+        $ok = $true
+        foreach ($t in $termos) { if (-not $i.Busca.Contains($t)) { $ok = $false; break } }
+        if ($ok) { [void]$r.Add($i) }
+    }
+    $script:Visiveis = $r
+    $uiLista.ItemsSource = $r
+    $instalado = Test-InvInstalado
+    $uiTitulo.Text = 'Meu inventário'
+    $uiContagem.Text = if ($null -eq $Inventario) { '' } elseif ($termos.Count) { "$($r.Count) de $(@($Inventario).Count)" } else { "$($r.Count) itens" }
+    $uiDica.Text = 'Buscar só no seu inventário'
+    $uiDica.Visibility = if ($uiBusca.Text) { 'Collapsed' } else { 'Visible' }
+    $uiLimpar.Visibility = if ($uiBusca.Text) { 'Visible' } else { 'Collapsed' }
+    $uiAtualizar.Content = if ($instalado) { 'Atualizar' } else { 'Ativar inventário' }
+    $uiVazio.Text = if (-not $instalado) { "Clique em Ativar inventário e depois feche e abra o jogo." } elseif ($null -eq $Inventario) { if ($MotivoInv) { $MotivoInv } else { 'Entre no mundo com o personagem e clique em Atualizar.' } } elseif ($termos.Count) { 'Nada encontrado no seu inventário.' } else { 'Seu inventário está vazio.' }
+    $uiVazio.Visibility = if ($r.Count) { 'Collapsed' } else { 'Visible' }
+    foreach ($x in $uiCampoArma, $uiCampoArmadura, $uiCampoMutador, $uiCampoFragmento, $uiCampoCopias, $uiTodos) { $x.Visibility = 'Collapsed' }
+    Update-AvisoNivel
+    $uiCampoQuantidade.Visibility = if (@($r | Where-Object { $_.Qtd -gt 1 -and $_.Pode }).Count) { 'Visible' } else { 'Collapsed' }
+}
+
 function Update-Lista {
     $cat = "$($uiCategorias.SelectedItem.Nome)"
+    $uiAtualizar.Visibility = if ($cat -eq 'Meu inventário') { 'Visible' } else { 'Collapsed' }
+    if ($cat -eq 'Meu inventário') { Update-ListaInventario; return }
+    $uiCampoCopias.Visibility = 'Visible'
     $termos = @((ConvertTo-Busca $uiBusca.Text).Split(' ', [StringSplitOptions]::RemoveEmptyEntries))
     $r = New-Object Collections.ArrayList
     $porEfeito = New-Object Collections.ArrayList  # achados só pela descrição: vão depois dos achados pelo nome
     $tipos = @{}
+    $naAba = 0
     foreach ($i in $Itens) {
-        # A busca procura em tudo; sem busca, vale a categoria escolhida.
-        if ($termos.Count) { $ok = $true; foreach ($t in $termos) { if (-not $i.Busca.Contains($t)) { $ok = $false; break } }; if (-not $ok) { continue } }
-        elseif ($cat -eq 'Favoritos') { if (-not $Favs.Contains($i.Classe)) { continue } }
+        # A busca vale só para a aba aberta; em "Tudo", procura em todos os itens.
+        if ($cat -eq 'Favoritos') { if (-not $Favs.Contains($i.Classe)) { continue } }
         elseif ($cat -ne 'Tudo' -and $i.Categoria -ne $cat) { continue }
+        $naAba++
+        $ok = $true
+        foreach ($t in $termos) { if (-not $i.Busca.Contains($t)) { $ok = $false; break } }
+        if (-not $ok) { continue }
         $tipos[$i.Categoria] = $true
         $peloNome = $true
         foreach ($t in $termos) { if (-not $i.BuscaNome.Contains($t)) { $peloNome = $false; break } }
@@ -371,11 +518,12 @@ function Update-Lista {
     $uiLista.ItemsSource = $r
     if ($r.Count) { $uiLista.ScrollIntoView($r[0]) }
 
-    $uiTitulo.Text = if ($termos.Count) { 'Resultados' } else { $cat }
-    $uiContagem.Text = if ($r.Count -eq 1) { '1 item' } else { "$($r.Count) itens" }
+    $uiTitulo.Text = $cat
+    $uiContagem.Text = if ($termos.Count) { "$($r.Count) de $naAba" } elseif ($r.Count -eq 1) { '1 item' } else { "$($r.Count) itens" }
+    $uiDica.Text = if ($cat -eq 'Tudo') { 'Buscar em todos os itens: nome em inglês ou efeito' } else { "Buscar só em $cat" }
     $uiDica.Visibility = if ($uiBusca.Text) { 'Collapsed' } else { 'Visible' }
     $uiLimpar.Visibility = if ($uiBusca.Text) { 'Visible' } else { 'Collapsed' }
-    $uiVazio.Text = if ($cat -eq 'Favoritos' -and -not $termos.Count) { 'Clique na estrela de um item para ele aparecer aqui.' } else { "Nenhum item encontrado.`nTente o nome em inglês ou outra palavra do efeito." }
+    $uiVazio.Text = if ($cat -eq 'Favoritos' -and -not $termos.Count) { 'Clique na estrela de um item para ele aparecer aqui.' } elseif ($cat -ne 'Tudo') { "Nada encontrado em $cat.`nPara procurar em todos os itens, abra a aba Tudo." } else { "Nenhum item encontrado.`nTente o nome em inglês ou outra palavra do efeito." }
     $uiVazio.Visibility = if ($r.Count) { 'Collapsed' } else { 'Visible' }
     $uiTodos.Visibility = if ($r.Count -gt 1) { 'Visible' } else { 'Collapsed' }
 
@@ -425,17 +573,31 @@ function Update-Estado {
 # ---------- eventos ----------
 $grupos = @{}
 foreach ($g in ($Itens | Group-Object Categoria)) { $grupos[$g.Name] = $g.Count }
-$script:Abas = @(foreach ($c in (@('Favoritos', 'Tudo') + @($Itens | ForEach-Object Categoria | Select-Object -Unique))) {
-        [pscustomobject]@{ Nome = $c; Icone = $Icones[$c]; Qtd = $(if ($c -eq 'Favoritos') { $Favs.Count } elseif ($c -eq 'Tudo') { $Itens.Count } else { $grupos[$c] }) }
+$script:Abas = @(foreach ($c in (@('Meu inventário', 'Favoritos', 'Tudo') + @($Itens | ForEach-Object Categoria | Select-Object -Unique))) {
+        [pscustomobject]@{ Nome = $c; Icone = $Icones[$c]; Qtd = $(if ($c -eq 'Meu inventário') { '' } elseif ($c -eq 'Favoritos') { $Favs.Count } elseif ($c -eq 'Tudo') { $Itens.Count } else { $grupos[$c] }) }
     })
+$script:AbaInv = $Abas[0]; $script:AbaFav = $Abas[1]
 $uiCategorias.ItemsSource = $Abas
-$uiCategorias.SelectedItem = if ($Favs.Count) { $Abas[0] } else { $Abas[2] }
+$uiCategorias.SelectedItem = if ($Favs.Count) { $AbaFav } else { $Abas[3] }
 $uiNivelArma.Text = "$([Math]::Min([int]$Cfg.NivelArma, $NivelMax))"; $uiNivelArmadura.Text = "$([Math]::Min([int]$Cfg.NivelArmadura, $NivelMax))"
 $uiNivelMutador.Text = "$($Cfg.NivelMutador)"; $uiNivelFragmento.Text = "$($Cfg.NivelFragmento)"
 foreach ($x in $uiNivelArma, $uiNivelArmadura, $uiNivelMutador, $uiNivelFragmento) { $x.Add_TextChanged({ Update-AvisoNivel }) }
 $uiTopo.IsChecked = [bool]$Cfg.Topo; $Janela.Topmost = [bool]$Cfg.Topo
 
-$uiCategorias.Add_SelectionChanged({ if (-not $uiCategorias.SelectedItem) { return }; if ($uiBusca.Text) { $uiBusca.Text = '' } else { Update-Lista } })
+$script:relogioInv = New-Object Windows.Threading.DispatcherTimer
+$relogioInv.Interval = [TimeSpan]::FromMilliseconds(200)
+$relogioInv.Add_Tick({ Read-RespostaInv })
+$uiCategorias.Add_SelectionChanged({
+        if (-not $uiCategorias.SelectedItem) { return }
+        Update-Lista
+        # Ao abrir a aba, a lista é lida de novo: o personagem ou os itens podem ter mudado.
+        if ($uiCategorias.SelectedItem.Nome -eq 'Meu inventário' -and -not $EsperaInv -and (Test-InvInstalado) -and (Test-Conectado)) { Request-Inventario }
+    })
+$uiAtualizar.Add_Click({
+        if (Test-InvInstalado) { Request-Inventario; return }
+        try { Install-Inv; Set-Aviso 'Inventário ativado. Feche e abra o jogo.' } catch { Set-Aviso "Não consegui ativar: $($_.Exception.Message)" -Erro }
+        Update-Lista
+    })
 $uiBusca.Add_TextChanged({ Update-Lista })
 $uiLimpar.Add_Click({ $uiBusca.Text = ''; [void]$uiBusca.Focus() })
 $uiTopo.Add_Click({ $Janela.Topmost = [bool]$uiTopo.IsChecked })
@@ -457,7 +619,8 @@ $uiTodos.Add_Click({
 $uiLista.AddHandler([Windows.Controls.Primitives.ButtonBase]::ClickEvent, [Windows.RoutedEventHandler] {
         param($origem, $e)
         $botao = $e.OriginalSource; $item = $botao.DataContext
-        if ($botao.Tag -eq 'dropar') {
+        if ($botao.Tag -eq 'dropar' -and $item.Inventario) { Remove-DoInventario $item }
+        elseif ($botao.Tag -eq 'dropar') {
             if ($item.Categoria -eq 'Missão') {
                 $script:Pendentes = @($item); $script:BotaoPendente = $botao
                 Show-Confirma 'Dropar item de missão?' "$($item.Nome) pode bagunçar o progresso do save." { if (Send-Itens $Pendentes) { Show-Enviado $BotaoPendente } }
@@ -470,9 +633,9 @@ $uiLista.AddHandler([Windows.Controls.Primitives.ButtonBase]::ClickEvent, [Windo
             $botao.Content = $item.Estrela
             $Cfg.Favoritos = @($Favs)
             Save-Config
-            $Abas[0].Qtd = $Favs.Count
+            $AbaFav.Qtd = $Favs.Count
             $uiCategorias.Items.Refresh()
-            if ("$($uiCategorias.SelectedItem.Nome)" -eq 'Favoritos' -and -not $uiBusca.Text) { Update-Lista }
+            if ("$($uiCategorias.SelectedItem.Nome)" -eq 'Favoritos') { Update-Lista }
         }
     })
 $Janela.Add_SourceInitialized({
