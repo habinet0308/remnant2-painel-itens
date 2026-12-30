@@ -130,6 +130,8 @@ Para achar um item, digite no campo de busca **(2)**:
 - **Pelo nome**, em inglês: `ring`, `heart` ou `shotgun`
 - **Pelo efeito**, em português: `regenera vida`, `chance critica` ou `escudo`. Vale para anéis, amuletos e relíquias.
 
+A busca procura **só na aba em que você está**. Para procurar em todos os itens, abra a aba **Tudo**.
+
 **Pronto, está instalado!** 
 
 ---
@@ -144,12 +146,47 @@ Não precisa instalar de novo. É só:
 
 💡 Quer o painel por cima do jogo? Nas opções de vídeo do jogo, escolha **janela sem bordas** e marque **Sempre no topo** no painel.
 
+# Remover itens do inventário
+
+![Aba Meu inventário](imagens/inventario.png)
+
+A aba **Meu inventário** mostra o que o seu personagem tem agora e deixa tirar o que você não quer mais.
+
+1. Entre no mundo com o personagem que quer mexer.
+2. No painel, clique em **Meu inventário**. A lista aparece sozinha. Se pegar algo novo no jogo, clique em **Atualizar**.
+3. Em materiais e outros itens com várias unidades, escreva quantos quer tirar em **Quantidade**.
+4. Clique em **Remover** e confirme.
+
+⚠️ **Remover não tem desfazer.** Leia o nome do item antes de confirmar.
+
+**O que protege você:**
+
+- Antes de cada remoção, o painel guarda uma cópia do seu save na pasta `Copias do save`, dentro da pasta `Lone Trainer`. Se a cópia falhar, nada é removido.
+- Itens **equipados** e itens de **missão** não podem ser removidos.
+- Mutadores encaixados em armas devem aparecer como **Em uso**. Se um deles aparecer com o botão **Remover**, não clique.
+
+Apareceu o botão **Ativar inventário**? Clique nele, feche o jogo e abra de novo.
+
+<details>
+<summary>Como voltar uma cópia do save</summary>
+
+1. Feche o jogo.
+2. Na Steam, clique com o botão direito em **Remnant II**, vá em **Propriedades** e desligue a nuvem (**Steam Cloud**), para ela não trocar o save de volta.
+3. Abra a pasta `Copias do save` e escolha a pasta com a data e a hora que você quer.
+4. Dentro dela há uma pasta com um número. Copie essa pasta.
+5. Aperte **Windows + R**, cole `%USERPROFILE%\Saved Games\Remnant2\Steam` e aperte **Enter**.
+6. Cole a pasta ali e escolha **Substituir os arquivos**.
+7. Abra o jogo e confira. Se estiver tudo certo, ligue a nuvem de novo.
+
+Tudo o que você fez no jogo depois daquela cópia se perde.
+</details>
+
 # O que é cada coisa no painel
 
 | No painel | O que faz |
 |---|---|
 | **Dropar** | Faz o item cair. Depois o botão vira **De novo**, para você saber o que já dropou. |
-| **Busca** | Procura pelo nome em inglês ou pelo efeito em português |
+| **Busca** | Procura na aba aberta, pelo nome em inglês ou pelo efeito em português. Na aba **Tudo**, procura em todos. |
 | ⭐ **Estrela** | Guarda o item na aba Favoritos |
 | **Nível** | O nível em que o item cai. Aparece em armas, armaduras, mutadores e fragmentos. O máximo do jogo é **255**. |
 | **Cópias** | Quantas vezes o item cai |
@@ -203,6 +240,12 @@ Olhe no chão em volta do personagem. Se não caiu, teste outro item. Estes cinc
 </details>
 
 <details>
+<summary><b>O inventário diz que o jogo não respondeu</b></summary>
+
+Entre no mundo com o personagem e clique em **Atualizar**. Se continuar, feche e abra o jogo.
+</details>
+
+<details>
 <summary><b>A arma veio com metade do nível</b></summary>
 
 É normal. Ao pegar a arma do chão, o próprio jogo ajusta o nível pela sua arma mais forte. Pedindo 250, algumas especiais podem vir com 125.
@@ -224,7 +267,7 @@ Mods que mexem no jogo às vezes causam alerta. Se não se sentir seguro, não i
 
 1. Feche o jogo e abra a pasta `Win64` (passo 3).
 2. Apague **só** estes 4: a pasta `Mods` e os arquivos `dwmapi`, `UE4SS` e `UE4SS-settings`.
-3. Apague a pasta `Lone Trainer` de Documentos.
+3. Apague a pasta `Lone Trainer` de Documentos. As cópias do save ficam dentro dela; se quiser guardar, copie antes.
 
 ⚠️ Não apague mais nada da pasta do jogo. Se apagar algo sem querer, na Steam clique com o botão direito no jogo e vá em **Propriedades > Arquivos instalados > Verificar integridade**.
 
